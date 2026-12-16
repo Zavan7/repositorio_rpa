@@ -7,7 +7,7 @@
     <title>Vitor Zavan | Desenvolvedor Python · RPA · Backend</title>
     <meta
       name="description"
-      content="Portfólio de Vitor Zavan, desenvolvedor Python focado em RPA e backend. Maestro, orquestrador de automações em Django, Celery, Redis, WebSocket e agente em Go."
+      content="Vitor Zavan, desenvolvedor Python pleno em RPA e backend. Automações em operação real e o Maestro, orquestrador de robôs em Django, Celery, Redis, WebSocket e agente em Go."
     />
     <meta name="theme-color" content="#17212f" />
     <link rel="icon" type="image/svg+xml" href="images/logo-mark.svg" />
@@ -16,7 +16,7 @@
     <meta property="og:title" content="Vitor Zavan | Python · RPA · Backend" />
     <meta
       property="og:description"
-      content="Maestro: orquestrador de automações RPA em Django, com agente em Go. Projetos, stack e trajetória."
+      content="Automações em operação real e o Maestro, orquestrador de RPA em Django com agente em Go. Arquitetura, decisões técnicas e experiência."
     />
     <meta name="twitter:card" content="summary" />
 
@@ -26,7 +26,7 @@
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css?v=20261104b" />
+    <link rel="stylesheet" href="style.css?v=20261216a" />
     <script>
       document.documentElement.classList.add("js");
     </script>
@@ -56,8 +56,7 @@
           <a href="#maestro">Maestro</a>
           <a href="#automacoes">Automações</a>
           <a href="#stack">Stack</a>
-          <a href="#trajetoria">Trajetória</a>
-          <a href="#certificados">Certificados</a>
+          <a href="#experiencia">Experiência</a>
           <a class="btn btn-primary" href="#contato">Contato</a>
         </div>
       </nav>
@@ -69,19 +68,21 @@
         <div class="wrap hero-grid">
           <div>
             <span class="status"
-              ><i class="pulse"></i> online · construindo na ZV Labs</span
+              ><i class="pulse"></i> aberto a oportunidades · Python · RPA · backend</span
             >
 
             <h1>
-              Automação que roda em produção,
-              <em>não só no meu notebook.</em>
+              Automações que rodam sozinhas
+              <em>e falham com segurança.</em>
             </h1>
 
             <p class="hero-sub">
-              Sou o Vitor, desenvolvedor <strong>Python</strong> com foco em
-              <strong>RPA e backend</strong>. Construo robôs, orquestro a
-              execução deles e cuido do que costuma ficar de fora:
-              <strong>segurança, logs, tentativas e testes</strong>.
+              Sou o Vitor, desenvolvedor <strong>Python</strong> em
+              <strong>RPA e backend</strong>. Desde 2025 mantenho automações
+              de processos críticos em operação real e projetei o
+              <strong>Maestro</strong>, um orquestrador de robôs com fila,
+              agendamento, agente em Go e auditoria. Penso no robô como
+              serviço: <strong>observável, resiliente, seguro e testado</strong>.
             </p>
 
             <div class="cta">
@@ -128,20 +129,20 @@
       <div class="kpis">
         <div class="wrap kpis-grid">
           <div class="kpi">
-            <b id="kpiRepos">19</b>
-            <span>repositórios públicos</span>
-          </div>
-          <div class="kpi">
-            <b>v1.1.0</b>
-            <span>Maestro, com changelog</span>
+            <b>2025 →</b>
+            <span>RPA em operação real (HCosta)</span>
           </div>
           <div class="kpi">
             <b>Python + Go</b>
-            <span>orquestrador e agente</span>
+            <span>orquestrador e agente distribuído</span>
           </div>
           <div class="kpi">
-            <b>2025 →</b>
-            <span>RPA em ambiente real (HCosta)</span>
+            <b>v1.1.0</b>
+            <span>Maestro versionado (SemVer + changelog)</span>
+          </div>
+          <div class="kpi">
+            <b>RBAC</b>
+            <span>permissões por grupo e login protegido</span>
           </div>
         </div>
       </div>
@@ -153,10 +154,11 @@
             <p class="eyebrow">projeto principal</p>
             <h2>Maestro: orquestrador de automações RPA</h2>
             <p>
-              Um sistema que cadastra, executa, agenda e audita robôs. Foi
-              pensado como produto: perfis de acesso, execução isolada, log ao
-              vivo, retentativas e agente próprio para rodar na máquina do
-              cliente.
+              Plataforma que cadastra, executa, agenda e audita robôs. Nasceu
+              de um problema que vivo no dia a dia: scripts espalhados, sem
+              fila, sem histórico e sem controle de acesso. Desenhei a
+              arquitetura, implementei backend e agente e mantenho o projeto
+              com versionamento, changelog e testes.
             </p>
           </div>
 
@@ -168,7 +170,7 @@
                   <div>
                     <h3>Maestro <span class="badge">v1.1.0</span></h3>
                     <span class="c-muted" style="font-family: var(--font-mono); font-size: 0.74rem"
-                      >primeiro produto da ZV Labs</span
+                      >arquitetura, backend e agente: autoria própria</span
                     >
                   </div>
                 </div>
@@ -325,6 +327,44 @@
                 </p>
               </article>
             </div>
+
+            <div class="section-sub reveal">
+              <h3>Decisões técnicas e trade-offs</h3>
+              <p>O porquê de cada peça, e o que cada escolha custou.</p>
+            </div>
+
+            <div class="features">
+              <article class="fcard reveal">
+                <h4><span>▸</span> Por que Celery + Redis</h4>
+                <p>
+                  Robô não pode rodar dentro do ciclo HTTP. A fila tira a
+                  execução da requisição, dá timeout e retentativa por robô e
+                  permite escalar workers sem mexer no Django. O custo é mais
+                  um serviço para operar e monitorar, por isso existe a tela
+                  de status.
+                </p>
+              </article>
+
+              <article class="fcard reveal">
+                <h4><span>▸</span> Por que WebSocket e não polling</h4>
+                <p>
+                  O log chega ao navegador enquanto o robô roda, sem martelar
+                  o servidor com requisições. Como WebSocket não guarda
+                  histórico, o log também é gravado a cada 0,5 s: equilíbrio
+                  entre escrita no banco e quem abre a página no meio.
+                </p>
+              </article>
+
+              <article class="fcard reveal">
+                <h4><span>▸</span> Por que um agente em Go</h4>
+                <p>
+                  Muitos robôs precisam rodar na máquina do cliente. Go gera um
+                  binário único, sem runtime para instalar, e o agente abre a
+                  conexão de saída, então o cliente não precisa liberar porta.
+                  Reenvio ao reconectar evita perder resultado em rede instável.
+                </p>
+              </article>
+            </div>
           </div>
         </div>
       </section>
@@ -334,11 +374,12 @@
         <div class="wrap">
           <div class="section-head reveal">
             <p class="eyebrow">ls automacoes/</p>
-            <h2>Automações: o meu foco</h2>
+            <h2>Automações</h2>
             <p>
-              Robôs que acessam sistemas, tratam dados e entregam resultado,
-              com Page Object, SOLID, logs estruturados e execuções
-              registradas em banco. Do desafio simples ao fluxo completo.
+              Robôs que acessam sistemas, tratam dados e entregam resultado.
+              O padrão é o mesmo em todos: Page Object, responsabilidades
+              separadas, configuração por ambiente, logs estruturados e
+              código de saída que o orquestrador entende.
             </p>
           </div>
 
@@ -358,7 +399,7 @@
               </div>
               <h3>Diário de Bordo: extração e consolidação de dados</h3>
               <p>
-                Robô que entra no sistema, extrai as informações de campanhas para Excel, trata e filtra a base e gera o relatório final consolidado. Organizado com Page Objects e logging.
+                Pipeline completo de ponta a ponta: autentica no sistema, extrai os dados de campanhas, trata e filtra a base com pandas e entrega o relatório consolidado. Cada etapa é isolada em Page Objects e registrada em log, o que facilita achar onde uma execução quebrou.
               </p>
               <div class="tags">
                 <span class="tag">Selenium</span>
@@ -376,7 +417,7 @@
               </div>
               <h3>Download automatizado de relatórios via CRM</h3>
               <p>
-                Faz login, navega até o menu, aplica filtros, limpa a pasta de destino e baixa o relatório sozinho, com log detalhado de cada etapa. Elimina um processo manual repetitivo.
+                Substitui um processo manual repetitivo: autentica, aplica os filtros, prepara a pasta de destino de forma idempotente e baixa o relatório, com credenciais fora do código (.env) e log de cada etapa para auditoria.
               </p>
               <div class="tags">
                 <span class="tag">Selenium</span>
@@ -386,158 +427,64 @@
               </div>
               <a class="go" href="https://github.com/Zavan7/Automa-o-Download-via-CRM" target="_blank" rel="noopener">repositório →</a>
             </article>
-            <article class="pcard reveal" data-c="selenium arquitetura dados">
-              <div class="pmeta">
-                <span>RPA-Challenge-3.0</span>
-                <span class="tool">Selenium + MongoDB</span>
-              </div>
-              <h3>RPA Challenge 3.0: resiliência e persistência</h3>
-              <p>
-                Automação com POO e Page Object Model, logging estruturado, tratamento de exceções e execuções gravadas no MongoDB. Refeita com outra ferramenta para comparar abordagens.
-              </p>
-              <div class="tags">
-                <span class="tag">Selenium</span>
-                <span class="tag">MongoDB</span>
-                <span class="tag">POO</span>
-                <span class="tag">Logging</span>
-                <span class="tag">uv</span>
-              </div>
-              <a class="go" href="https://github.com/Zavan7/RPA-Challenge-3.0" target="_blank" rel="noopener">repositório →</a>
-            </article>
-            <article class="pcard reveal" data-c="playwright dados">
-              <div class="pmeta">
-                <span>RPA-Challenge-2.0</span>
-                <span class="tool">Playwright + pandas</span>
-              </div>
-              <h3>RPA Challenge 2.0: do Excel ao formulário</h3>
-              <p>
-                Baixa um arquivo Excel, lê os dados com pandas e preenche o formulário do site automaticamente, com logs em arquivos rotativos e Dockerfile.
-              </p>
-              <div class="tags">
-                <span class="tag">Playwright</span>
-                <span class="tag">pandas</span>
-                <span class="tag">openpyxl</span>
-                <span class="tag">Docker</span>
-              </div>
-              <a class="go" href="https://github.com/Zavan7/RPA-Challenge-2.0" target="_blank" rel="noopener">repositório →</a>
-            </article>
             <article class="pcard reveal" data-c="playwright arquitetura">
               <div class="pmeta">
                 <span>desafio_rpa_seis</span>
                 <span class="tool">Playwright</span>
               </div>
-              <h3>RPA com SOLID (Responsabilidade Única)</h3>
+              <h3>Contrato entre robô e orquestrador</h3>
               <p>
-                Cada parte do robô tem uma responsabilidade: configuração do navegador, serviço, Page Objects e erros que viram código de saída para o orquestrador. Tem modo debug por variável de ambiente.
+                Robô estruturado em camadas (configuração do navegador, serviço e Page Objects) com erros de domínio mapeados para códigos de saída, para o orquestrador decidir entre retentar, alertar ou encerrar. Logs em JSON e modo debug por variável de ambiente.
               </p>
               <div class="tags">
                 <span class="tag">Playwright</span>
-                <span class="tag">Page Object</span>
                 <span class="tag">SOLID</span>
+                <span class="tag">Exit codes</span>
                 <span class="tag">logs JSON</span>
               </div>
               <a class="go" href="https://github.com/Zavan7/desafio_rpa_seis" target="_blank" rel="noopener">repositório →</a>
             </article>
-            <article class="pcard reveal" data-c="playwright arquitetura">
+            <article class="pcard reveal" data-c="selenium playwright arquitetura dados">
               <div class="pmeta">
-                <span>desafio_rpa_cinco</span>
-                <span class="tool">Playwright</span>
+                <span>RPA-Challenge 2.0 / 3.0</span>
+                <span class="tool">Playwright · Selenium</span>
               </div>
-              <h3>Exceções de interação em elementos</h3>
+              <h3>Mesmo processo, duas stacks: comparação de abordagens</h3>
               <p>
-                Trata <code>ElementNotInteractable</code> e <code>InvalidElementState</code>: dois botões com o mesmo nome, um invisível, e um campo que só habilita após clicar em Editar.
+                O mesmo fluxo (Excel para formulário web) implementado com Playwright e com Selenium, para comparar espera automática, estabilidade e manutenção. Inclui persistência das execuções em MongoDB, logs rotativos e Dockerfile.
               </p>
               <div class="tags">
                 <span class="tag">Playwright</span>
-                <span class="tag">Exceções</span>
-                <span class="tag">Page Object</span>
-              </div>
-              <a class="go" href="https://github.com/Zavan7/desafio_rpa_cinco" target="_blank" rel="noopener">repositório →</a>
-            </article>
-            <article class="pcard reveal" data-c="playwright dados">
-              <div class="pmeta">
-                <span>desafio_rpa_quatro</span>
-                <span class="tool">Playwright + MongoDB</span>
-              </div>
-              <h3>Sincronização com auto-waiting</h3>
-              <p>
-                Resolve elementos que demoram a renderizar usando a espera automática do Playwright, em vez de pausas fixas, e registra as execuções em MongoDB e em logs.
-              </p>
-              <div class="tags">
-                <span class="tag">Playwright</span>
-                <span class="tag">MongoDB</span>
-                <span class="tag">Logging</span>
-                <span class="tag">uv</span>
-              </div>
-              <a class="go" href="https://github.com/Zavan7/desafio_rpa_quatro" target="_blank" rel="noopener">repositório →</a>
-            </article>
-            <article class="pcard reveal" data-c="playwright dados">
-              <div class="pmeta">
-                <span>desafio_rpa_dois / tres</span>
-                <span class="tool">Playwright + MongoDB</span>
-              </div>
-              <h3>Validação de falhas de login</h3>
-              <p>
-                Simula tentativas de login inválidas e confere as mensagens de erro, com logs em JSON, configuração por variáveis de ambiente e gravação opcional em MongoDB.
-              </p>
-              <div class="tags">
-                <span class="tag">Playwright</span>
-                <span class="tag">MongoDB</span>
-                <span class="tag">logs JSON</span>
-                <span class="tag">.env</span>
-              </div>
-              <div class="go-row">
-                <a href="https://github.com/Zavan7/desafio_rpa_dois" target="_blank" rel="noopener">desafio 2 →</a>
-                <a href="https://github.com/Zavan7/desafio_rpa_tres" target="_blank" rel="noopener">desafio 3 →</a>
-              </div>
-            </article>
-            <article class="pcard reveal" data-c="playwright">
-              <div class="pmeta">
-                <span>desafio_rpa</span>
-                <span class="tool">Playwright</span>
-              </div>
-              <h3>Cenários E2E: login, exceções e filtros</h3>
-              <p>
-                Conjunto de cenários de teste de ponta a ponta: login positivo e negativo, falhas comuns de interface dinâmica, filtros combinados, ordenação e reset.
-              </p>
-              <div class="tags">
-                <span class="tag">Playwright</span>
-                <span class="tag">E2E</span>
-                <span class="tag">Assertions</span>
-              </div>
-              <a class="go" href="https://github.com/Zavan7/desafio_rpa" target="_blank" rel="noopener">repositório →</a>
-            </article>
-            <article class="pcard reveal" data-c="selenium dados">
-              <div class="pmeta">
-                <span>TesteRPA</span>
-                <span class="tool">Selenium + MongoDB</span>
-              </div>
-              <h3>Primeiro robô: Google até o instalador do Python</h3>
-              <p>
-                Pesquisa no Google, acessa o site oficial do Python, localiza a versão 3.11.9 e baixa o instalador, enviando o relatório da execução ao MongoDB. Foi o ponto de partida.
-              </p>
-              <div class="tags">
                 <span class="tag">Selenium</span>
                 <span class="tag">MongoDB</span>
-                <span class="tag">PyMongo</span>
+                <span class="tag">Docker</span>
               </div>
-              <a class="go" href="https://github.com/Zavan7/TesteRPA" target="_blank" rel="noopener">repositório →</a>
+              <div class="go-row">
+                <a href="https://github.com/Zavan7/RPA-Challenge-2.0" target="_blank" rel="noopener">Playwright →</a>
+                <a href="https://github.com/Zavan7/RPA-Challenge-3.0" target="_blank" rel="noopener">Selenium →</a>
+              </div>
             </article>
-            <article class="pcard reveal" data-c="arquitetura">
+            <article class="pcard reveal" data-c="playwright arquitetura dados">
               <div class="pmeta">
-                <span>rpa_poo</span>
-                <span class="tool">Estudo</span>
+                <span>desafio_rpa · 2 a 5</span>
+                <span class="tool">Playwright + MongoDB</span>
               </div>
-              <h3>Orientação a objetos aplicada a robôs</h3>
+              <h3>Padrões de resiliência para interfaces instáveis</h3>
               <p>
-                Material de estudo sobre classes, objetos, atributos e herança, e como essa base organiza uma automação em vez de um script longo.
+                Catálogo de soluções para as falhas mais comuns em RPA web: elementos que demoram a renderizar (auto-waiting no lugar de sleep), botões duplicados ou invisíveis, campos que só habilitam após ação, validação de erros de login e cenários E2E com asserções.
               </p>
               <div class="tags">
-                <span class="tag">Python</span>
-                <span class="tag">POO</span>
-                <span class="tag">Clean Code</span>
+                <span class="tag">Playwright</span>
+                <span class="tag">Auto-waiting</span>
+                <span class="tag">E2E</span>
+                <span class="tag">MongoDB</span>
               </div>
-              <a class="go" href="https://github.com/Zavan7/rpa_poo" target="_blank" rel="noopener">repositório →</a>
+              <div class="go-row">
+                <a href="https://github.com/Zavan7/desafio_rpa" target="_blank" rel="noopener">E2E →</a>
+                <a href="https://github.com/Zavan7/desafio_rpa_dois" target="_blank" rel="noopener">login →</a>
+                <a href="https://github.com/Zavan7/desafio_rpa_quatro" target="_blank" rel="noopener">sincronização →</a>
+                <a href="https://github.com/Zavan7/desafio_rpa_cinco" target="_blank" rel="noopener">interação →</a>
+              </div>
             </article>
           </div>
 
@@ -556,10 +503,11 @@
         <div class="wrap">
           <div class="section-head reveal">
             <p class="eyebrow">ls backend/</p>
-            <h2>Além do RPA: produtos em backend</h2>
+            <h2>Backend e produtos</h2>
             <p>
-              Onde aplico o que aprendo nas automações: Django, FastAPI,
-              autenticação e segurança.
+              Sistemas web com o mesmo cuidado das automações: autenticação
+              delegada, entrada sanitizada, pagamentos e serviços
+              desacoplados.
             </p>
           </div>
 
@@ -567,7 +515,7 @@
             <article class="pcard reveal">
               <div class="pmeta">
                 <span>blog-zvlabs</span>
-                <span class="state wip">em desenvolvimento</span>
+                <span class="state wip">em andamento</span>
               </div>
               <h3>Blog ZV Labs</h3>
               <p>
@@ -584,7 +532,7 @@
             <article class="pcard reveal">
               <div class="pmeta">
                 <span>e-comerce</span>
-                <span class="state wip">em construção</span>
+                <span class="state wip">em andamento</span>
               </div>
               <h3>E-commerce de joias</h3>
               <p>
@@ -600,18 +548,18 @@
             <article class="pcard reveal">
               <div class="pmeta">
                 <span>Eco</span>
-                <span class="state wip">em desenvolvimento</span>
+                <span class="state wip">em andamento</span>
               </div>
               <h3>Eco: microsserviço de notificações</h3>
               <p>
-                Serviço em FastAPI que centraliza os avisos do Maestro. O primeiro passo é o e-mail de falha definitiva do robô, já pensado para migrar para o serviço.
+                Extração das notificações do Maestro para um serviço próprio em FastAPI, desacoplando o envio de avisos do orquestrador. Começa pelo alerta de falha definitiva do robô.
               </p>
               <div class="tags">
                 <span class="tag">FastAPI</span>
                 <span class="tag">Microsserviço</span>
                 <span class="tag">Maestro</span>
               </div>
-              <span class="go off">sem repositório público ainda</span>
+              <span class="go off">código ainda não público</span>
             </article>
           </div>
         </div>
@@ -622,7 +570,7 @@
         <div class="wrap">
           <div class="section-head reveal">
             <p class="eyebrow">cat stack.txt</p>
-            <h2>Ferramentas que uso de verdade</h2>
+            <h2>Stack</h2>
           </div>
 
           <div class="stack">
@@ -693,102 +641,49 @@
         </div>
       </section>
 
-      <!-- ================= TRAJETÓRIA ================= -->
-      <section class="section alt" id="trajetoria">
+      <!-- ================= EXPERIÊNCIA ================= -->
+      <section class="section alt" id="experiencia">
         <div class="wrap">
           <div class="section-head reveal">
             <p class="eyebrow">git log --oneline</p>
-            <h2>Uma curva de evolução constante</h2>
-            <p>
-              De scripts de RPA a um orquestrador com agente próprio. Cada
-              etapa ficou registrada em repositório público.
-            </p>
+            <h2>Experiência</h2>
           </div>
 
           <div class="timeline">
             <div class="step now reveal">
-              <time>2026 · agora</time>
-              <h3>Maestro 1.1, Blog, Eco e a marca ZV Labs</h3>
+              <time>2025 → hoje</time>
+              <h3>Assistente de Control Desk · HCosta</h3>
               <p>
-                Orquestrador com log ao vivo, agentes em Go, agendamento e
-                varredura de segurança. Em paralelo, blog em Django com OAuth,
-                o microsserviço Eco e um e-commerce.
+                Responsável por automações de processos críticos da operação:
+                desenvolvimento dos robôs, consultas SQL, tratamento e
+                consolidação de dados, relatórios automatizados e
+                acompanhamento das execuções para garantir que o resultado
+                chegue no prazo.
               </p>
-            </div>
-
-            <div class="step reveal">
-              <time>2026</time>
-              <h3>Arquitetura aplicada à automação</h3>
-              <p>
-                Série de desafios RPA com Page Object, POO e SOLID. Foco em
-                código que outra pessoa consegue manter.
-              </p>
+              <ul>
+                <li>Robôs Python em operação diária</li>
+                <li>SQL para extração e métricas</li>
+                <li>Relatórios que substituem trabalho manual</li>
+                <li>Monitoramento e registro de execuções</li>
+              </ul>
             </div>
 
             <div class="step reveal">
               <time>2025 → hoje</time>
-              <h3>Assistente de Control Desk · HCosta</h3>
+              <h3>Maestro e ZV Labs · projetos autorais</h3>
               <p>
-                Automações para processos críticos, consultas SQL, tratamento e
-                consolidação de dados, relatórios automatizados e
-                monitoramento das execuções.
+                Arquitetura e desenvolvimento do Maestro (Django, Celery,
+                Redis, Channels e agente em Go), do Blog ZV Labs com OAuth 2.0
+                e do microsserviço Eco. Projetos levados com práticas de time:
+                versionamento semântico, changelog, testes e documentação.
               </p>
-              <ul>
-                <li>Python e RPA em operação real</li>
-                <li>Consultas SQL e métricas</li>
-                <li>Relatórios automatizados</li>
-                <li>Registro de execuções</li>
-              </ul>
             </div>
 
             <div class="step reveal">
               <time>em andamento</time>
               <h3>Análise e Desenvolvimento de Sistemas (ADS)</h3>
-              <p>
-                Graduação em paralelo à prática: estudo diário de Python,
-                Linux, segurança e engenharia de software.
-              </p>
+              <p>Graduação cursada em paralelo à atuação profissional.</p>
             </div>
-
-            <div class="step reveal">
-              <time>2024</time>
-              <h3>Primeiros robôs</h3>
-              <p>
-                Começo com RPA em Python e primeiros experimentos com
-                monitoramento em MongoDB.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================= CERTIFICADOS ================= -->
-      <section class="section" id="certificados">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <p class="eyebrow">ls certificados/</p>
-            <h2>Estudo contínuo, com comprovante</h2>
-            <p>
-              Cursos e certificações que vou concluindo. A lista completa e
-              verificável fica no meu LinkedIn.
-            </p>
-          </div>
-
-          <div class="certs" id="certGrid"></div>
-
-          <div class="cert-cta reveal">
-            <p>
-              <b>Todos os certificados no LinkedIn.</b> Lá cada curso aparece
-              com emissor, data e link de credencial, e a lista cresce a cada
-              conclusão.
-            </p>
-            <a
-              class="btn btn-primary"
-              href="https://www.linkedin.com/in/vitor-zavan-831907297/"
-              target="_blank"
-              rel="noopener"
-              >Ver no LinkedIn →</a
-            >
           </div>
         </div>
       </section>
@@ -798,11 +693,12 @@
         <div class="wrap labs">
           <div class="reveal">
             <p class="eyebrow">zv labs</p>
-            <h2>Um laboratório para aprender construindo</h2>
+            <h2>ZV Labs: onde os produtos tomam forma</h2>
             <p>
-              A ZV Labs é a marca sob a qual publico o que estudo e crio:
-              Maestro, Eco, blog e uma coleção de livros técnicos autorais.
-              Python, Linux, segurança e RPA, sempre com projeto real por trás.
+              A ZV Labs é a marca dos meus produtos: Maestro, Eco e o blog,
+              além de uma coleção de livros técnicos autorais sobre Python,
+              Linux, segurança e RPA. Os princípios ao lado valem para
+              qualquer código que eu entrego.
             </p>
             <div class="links">
               <a class="btn" href="https://github.com/Zavan7/blog-zvlabs" target="_blank" rel="noopener">Código do blog</a>
@@ -816,11 +712,12 @@
               <span class="term-title">zvlabs.txt</span>
             </div>
             <div class="term-body">
-              <span class="ln"><span class="c-muted">#</span> filosofia</span>
-              <span class="ln"><span class="c-acc">ideias</span>   → viram protótipos</span>
-              <span class="ln"><span class="c-acc">erros</span>    → viram documentação</span>
-              <span class="ln"><span class="c-acc">projetos</span> → viram aprendizado</span>
-              <span class="ln"><span class="c-ok">✔</span> foco: Python · Linux · segurança · RPA</span>
+              <span class="ln"><span class="c-muted">#</span> princípios de engenharia</span>
+              <span class="ln"><span class="c-acc">falha</span>      → tratada, registrada e reexecutável</span>
+              <span class="ln"><span class="c-acc">log</span>        → escrito para quem vai depurar às 3h</span>
+              <span class="ln"><span class="c-acc">segurança</span>  → requisito, não ajuste final</span>
+              <span class="ln"><span class="c-acc">código</span>     → feito para outra pessoa manter</span>
+              <span class="ln"><span class="c-ok">✔</span> decisão técnica documentada com o porquê</span>
             </div>
           </div>
         </div>
@@ -832,8 +729,8 @@
           <p class="eyebrow reveal">contato</p>
           <h2 class="reveal">Tem um processo manual que <em>merece um robô?</em></h2>
           <p class="reveal">
-            Vamos conversar sobre automação, RPA, Python e backend. Respondo
-            por e-mail e pelo LinkedIn.
+            Aberto a oportunidades como desenvolvedor Python em RPA,
+            automação e backend. Respondo por e-mail e pelo LinkedIn.
           </p>
           <div class="cta reveal">
             <a class="btn btn-primary" href="mailto:vitorzavanj@gmail.com">vitorzavanj@gmail.com</a>
@@ -852,6 +749,6 @@
       </div>
     </footer>
 
-    <script src="script.js?v=20261104b"></script>
+    <script src="script.js?v=20261216a"></script>
   </body>
 </html>
