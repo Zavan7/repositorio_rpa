@@ -142,86 +142,7 @@
     });
   });
 
-  /* ---------- Certificados (data/certificados.json) ---------- */
-  var certGrid = document.getElementById("certGrid");
-
-  function textoSeguro(valor) {
-    return document.createTextNode(valor == null ? "" : String(valor));
-  }
-
-  function urlSegura(url) {
-    return typeof url === "string" && /^https:\/\//i.test(url) ? url : null;
-  }
-
-  function criarCert(c) {
-    var card = document.createElement("article");
-    card.className = "cert reveal in";
-
-    if (c.emissor) {
-      var em = document.createElement("span");
-      em.className = "emissor";
-      em.appendChild(textoSeguro(c.emissor));
-      card.appendChild(em);
-    }
-
-    var h = document.createElement("h3");
-    h.appendChild(textoSeguro(c.titulo));
-    card.appendChild(h);
-
-    if (c.data) {
-      var d = document.createElement("span");
-      d.className = "data";
-      d.appendChild(textoSeguro(c.data));
-      card.appendChild(d);
-    }
-
-    if (Array.isArray(c.tags) && c.tags.length) {
-      var t = document.createElement("div");
-      t.className = "tags";
-      c.tags.forEach(function (tag) {
-        var s = document.createElement("span");
-        s.className = "tag";
-        s.appendChild(textoSeguro(tag));
-        t.appendChild(s);
-      });
-      card.appendChild(t);
-    }
-
-    var url = urlSegura(c.credencial_url);
-    if (url) {
-      var a = document.createElement("a");
-      a.className = "go";
-      a.href = url;
-      a.target = "_blank";
-      a.rel = "noopener";
-      a.appendChild(textoSeguro("ver credencial →"));
-      card.appendChild(a);
-    }
-
-    return card;
-  }
-
-  if (certGrid) {
-    fetch("data/certificados.json", { cache: "no-cache" })
-      .then(function (r) {
-        return r.ok ? r.json() : [];
-      })
-      .then(function (lista) {
-        if (!Array.isArray(lista) || !lista.length) {
-          certGrid.hidden = true;
-          return;
-        }
-        lista.forEach(function (c) {
-          if (c && c.titulo) certGrid.appendChild(criarCert(c));
-        });
-      })
-      .catch(function () {
-        certGrid.hidden = true;
-      });
-  }
-
   /* ---------- Atividade pública do GitHub ---------- */
-  var kpiRepos = document.getElementById("kpiRepos");
   var painel = document.getElementById("activity");
   var corpo = document.getElementById("activityBody");
 
@@ -230,7 +151,7 @@
     return d.toLocaleDateString("pt-BR");
   }
 
-  if (kpiRepos || painel) {
+  if (painel && corpo) {
     fetch("https://api.github.com/users/" + GITHUB_USER + "/repos?per_page=100&sort=pushed")
       .then(function (r) {
         if (!r.ok) throw new Error("GitHub " + r.status);
@@ -240,10 +161,6 @@
         var publicos = repos.filter(function (r) {
           return !r.fork;
         });
-
-        if (kpiRepos && publicos.length) kpiRepos.textContent = String(publicos.length);
-
-        if (!painel || !corpo) return;
 
         publicos
           .sort(function (a, b) {

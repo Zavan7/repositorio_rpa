@@ -680,6 +680,21 @@ svg {
   color: var(--text-soft);
 }
 
+.section-sub {
+  margin-top: 1rem;
+}
+
+.section-sub h3 {
+  font-size: 1.15rem;
+  letter-spacing: -0.01em;
+}
+
+.section-sub p {
+  margin-top: 0.3rem;
+  font-size: 0.9rem;
+  color: var(--text-soft);
+}
+
 /* ---------- Projetos ---------- */
 
 .filters {
@@ -970,79 +985,6 @@ svg {
 
 /* ---------- Certificados ---------- */
 
-.certs {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.1rem;
-}
-
-.cert {
-  display: flex;
-  flex-direction: column;
-  gap: 0.5rem;
-  padding: 1.5rem;
-  background: var(--card-bg);
-  border: 1px solid var(--border);
-  border-left: 3px solid var(--accent);
-  border-radius: var(--radius-lg);
-  transition: var(--ease);
-}
-
-.cert:hover {
-  border-color: var(--accent-text);
-  transform: translateY(-3px);
-}
-
-.cert .emissor {
-  font-family: var(--font-mono);
-  font-size: 0.72rem;
-  color: var(--accent-text);
-}
-
-.cert h3 {
-  font-size: 0.98rem;
-}
-
-.cert .data {
-  font-size: 0.8rem;
-  color: var(--text-muted);
-}
-
-.cert .tags {
-  margin-top: 0.3rem;
-}
-
-.cert a.go {
-  margin-top: auto;
-  padding-top: 0.6rem;
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  color: var(--accent-text);
-}
-
-.cert-cta {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1.2rem;
-  margin-top: 1.4rem;
-  padding: 1.5rem 1.8rem;
-  background: rgba(1, 20, 193, 0.14);
-  border: 1px solid var(--border-strong);
-  border-radius: var(--radius-lg);
-}
-
-.cert-cta p {
-  max-width: 640px;
-  color: var(--text-soft);
-  font-size: 0.93rem;
-}
-
-.cert-cta p b {
-  color: #fff;
-}
-
 /* ---------- ZV Labs ---------- */
 
 .labs {
@@ -1168,7 +1110,6 @@ svg {
 
   .features,
   .projects,
-  .certs,
   .stack {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -1223,7 +1164,6 @@ svg {
 @media (max-width: 640px) {
   .features,
   .projects,
-  .certs,
   .stack,
   .step ul {
     grid-template-columns: 1fr;
