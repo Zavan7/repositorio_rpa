@@ -26,7 +26,7 @@
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css?v=20261222i" />
+    <link rel="stylesheet" href="style.css?v=20261222l" />
     <script>
       document.documentElement.classList.add("js");
     </script>
@@ -205,18 +205,23 @@
               </div>
               <div class="bio reveal">
                 <p>
-                  Sou o Vitor, desenvolvedor Python. Na HCosta, meu foco é a
-                  <strong>estratégia e condução de discadores</strong>, e também
-                  automatizo rotinas da operação. É de lá que vem minha leitura de
-                  indicadores e regra de negócio, e o hábito de decidir com dados.
+                  Sou desenvolvedor Python e construo
+                  <strong>automações RPA</strong> e os sistemas por trás delas:
+                  de robôs que eliminam trabalho manual a backends em
+                  <strong>Django</strong> e <strong>FastAPI</strong>.
                 </p>
                 <p>
-                  No desenvolvimento, construo <strong>automações RPA</strong> e o
-                  ecossistema que as sustenta: o <strong>Maestro</strong>,
-                  orquestrador em <strong>Django</strong> com agente em Go, e o
-                  <strong>Eco</strong>, microsserviço em <strong>FastAPI</strong>.
-                  Uso <strong>IA</strong> como acelerador no desenvolvimento e
-                  venho desenvolvendo meu perfil de
+                  Meu diferencial é a proximidade com a operação. Na HCosta, atuo
+                  na <strong>estratégia e condução de discadores</strong> e
+                  automatizo rotinas do dia a dia. Foi ali que aprendi a começar
+                  pela regra de negócio e a medir resultado com dados.
+                </p>
+                <p>
+                  Fora dela, criei o <strong>Maestro</strong>, orquestrador de
+                  robôs em Django com agente em Go, e estou desenhando o
+                  <strong>Eco</strong>, microsserviço de notificações em FastAPI. Uso
+                  <strong>IA</strong> para acelerar a entrega, sem abrir mão de
+                  revisão, e invisto na formação em
                   <strong>liderança técnica</strong>.
                 </p>
               </div>
@@ -225,6 +230,7 @@
                 <li><b>Antes de codar</b> entendo o processo, a regra e o dado</li>
                 <li><b>Ao desenhar</b> separo responsabilidades e defino contratos</li>
                 <li><b>Ao entregar</b> testo, versiono e documento o porquê</li>
+                <li><b>Sempre</b> trato segurança como requisito, não como ajuste final</li>
                 <li><b>Em produção</b> acompanho logs, falhas e resultado</li>
               </ul>
             </div>
@@ -235,6 +241,7 @@
                 <button class="dtab t-web" id="tab-d-django" role="tab" aria-controls="d-django" aria-selected="false" tabindex="-1"><i></i>Django</button>
                 <button class="dtab t-api" id="tab-d-fastapi" role="tab" aria-controls="d-fastapi" aria-selected="false" tabindex="-1"><i></i>FastAPI</button>
                 <button class="dtab t-ia" id="tab-d-ia" role="tab" aria-controls="d-ia" aria-selected="false" tabindex="-1"><i></i>IA</button>
+                <button class="dtab t-sec" id="tab-d-sec" role="tab" aria-controls="d-sec" aria-selected="false" tabindex="-1"><i></i>Segurança</button>
                 <button class="dtab t-lead" id="tab-d-lead" role="tab" aria-controls="d-lead" aria-selected="false" tabindex="-1"><i></i>Liderança</button>
               </div>
               <div class="dpanel t-rpa" id="d-rpa" role="tabpanel" aria-labelledby="tab-d-rpa" tabindex="0">
@@ -266,15 +273,15 @@
               <div class="dpanel t-api" id="d-fastapi" role="tabpanel" aria-labelledby="tab-d-fastapi" tabindex="0">
                 <span class="dpanel-k">// fastapi · serviços desacoplados</span>
                 <h3>Cada peça com uma responsabilidade</h3>
-                <p>Quando uma parte do sistema precisa evoluir sozinha, ela vira um serviço. O Eco nasceu assim: as notificações saem de dentro do Maestro e passam a ser um microsserviço em FastAPI, com contrato próprio, sem acoplar o orquestrador ao canal de envio.</p>
+                <p>Quando uma parte do sistema precisa evoluir sozinha, ela vira um serviço. O Eco está sendo desenhado assim: as notificações vão sair de dentro do Maestro e virar um microsserviço em FastAPI, com contrato próprio e versionado, sem acoplar o orquestrador ao canal de envio.</p>
                 <span class="dpanel-sub">// na prática</span>
                 <ul class="checks">
                   <li>APIs assíncronas com validação de entrada e saída via Pydantic</li>
                   <li>Contrato claro entre serviços: o Maestro publica o evento, o Eco decide como avisar</li>
-                  <li>Primeiro caso de uso: alerta de falha definitiva de um robô</li>
+                  <li>Primeiro caso de uso planejado: alerta de falha definitiva de um robô</li>
                   <li>Novos canais entram sem mexer no orquestrador</li>
                 </ul>
-                <div class="evidence"><span class="evidence-l">onde:</span><span>Eco · em andamento</span><a href="https://github.com/Zavan7/maestro-zavan" target="_blank" rel="noopener">Maestro</a></div>
+                <div class="evidence"><span class="evidence-l">onde:</span><span>Eco · em definição</span><a href="https://github.com/Zavan7/maestro-zavan" target="_blank" rel="noopener">Maestro</a></div>
               </div>
               <div class="dpanel t-ia" id="d-ia" role="tabpanel" aria-labelledby="tab-d-ia" tabindex="0">
                 <span class="dpanel-k">// ia · acelerador no desenvolvimento</span>
@@ -288,6 +295,19 @@
                   <li>Estudo de IA aplicada ao trabalho e à liderança</li>
                 </ul>
                 <div class="evidence"><span class="evidence-l">formação:</span><a href="https://cursos.alura.com.br/user/vitorzavanj" target="_blank" rel="noopener">IA no trabalho: assistentes e agentes</a><a href="https://cursos.alura.com.br/user/vitorzavanj" target="_blank" rel="noopener">Liderança na era da IA</a><a href="https://cursos.alura.com.br/user/vitorzavanj" target="_blank" rel="noopener">Claude Code</a></div>
+              </div>
+              <div class="dpanel t-sec" id="d-sec" role="tabpanel" aria-labelledby="tab-d-sec" tabindex="0">
+                <span class="dpanel-k">// segurança · prioridade contínua</span>
+                <h3>Segurança desde o desenho, não no fim</h3>
+                <p>Segurança é uma prioridade constante e um estudo que não para. Trato como requisito desde o início: o que cada parte pode acessar, quem pode fazer o quê e o que acontece quando algo falha. A cada coisa nova que aprendo, reviso o que já está no ar.</p>
+                <span class="dpanel-sub">// na prática</span>
+                <ul class="checks">
+                  <li>Menor privilégio: permissões por grupo e robôs sem acesso aos segredos da aplicação</li>
+                  <li>Login protegido contra força bruta (django-axes) e autenticação via OAuth 2.0</li>
+                  <li>Agente em Go restrito à pasta aprovada, bloqueando ../ e links simbólicos</li>
+                  <li>Entrada sanitizada, credenciais fora do código e HTTPS configurável</li>
+                </ul>
+                <div class="evidence"><span class="evidence-l">onde:</span><a href="https://github.com/Zavan7/maestro-zavan" target="_blank" rel="noopener">Maestro</a><a href="https://github.com/Zavan7/blog-zvlabs" target="_blank" rel="noopener">Blog ZV Labs</a><span>estudo contínuo: Linux e segurança de aplicações</span></div>
               </div>
               <div class="dpanel t-lead" id="d-lead" role="tabpanel" aria-labelledby="tab-d-lead" tabindex="0">
                 <span class="dpanel-k">// liderança técnica <span class="state wip">em desenvolvimento</span></span>
@@ -337,7 +357,7 @@
                 <span class="step-chips"><span class="chip-rpa">rpa</span><span class="chip-web">web</span><span class="chip-lead">liderança</span></span>
               </div>
               <h3>Maestro e ZV Labs · projetos autorais</h3>
-              <p>Arquitetura e desenvolvimento do Maestro, do Blog ZV Labs e do microsserviço Eco, com escopo por versão, SemVer, changelog e testes.</p>
+              <p>Arquitetura e desenvolvimento do Maestro e do Blog ZV Labs, e desenho do microsserviço Eco, com escopo por versão, SemVer, changelog e testes.</p>
             </div>
 
             <div class="step glass reveal">
@@ -379,13 +399,15 @@
             <div class="pfeature-main">
               <div class="pmeta">
                 <span>maestro-zavan</span>
-                <span class="tool">projeto autoral · v1.1.0</span>
+                <span class="tool">projeto autoral · v1.1.0 · <span class="state wip">em evolução</span></span>
               </div>
               <h3>Maestro: orquestrador de automações RPA</h3>
               <p>
                 Plataforma que cadastra, executa, agenda e audita robôs. Desenhei
                 a arquitetura, implementei backend e agente e conduzo o projeto
-                como produto, com escopo por versão, changelog e testes.
+                como produto, com escopo por versão, changelog e testes. Hoje ele
+                está em evolução: refinando regras de negócio, proposta de valor
+                para o mercado e pontos técnicos a cada versão.
               </p>
               <span class="step-chips"><span class="chip-rpa">rpa</span><span class="chip-web">web</span><span class="chip-lead">liderança</span></span>
               <div class="tags"><span class="tag">Django</span><span class="tag">Celery + Redis</span><span class="tag">Channels</span><span class="tag">Go</span><span class="tag">Docker</span></div>
@@ -400,6 +422,46 @@
                 <li><b>Celery + Redis:</b> robô fora do ciclo HTTP, com timeout e retentativa</li>
                 <li><b>WebSocket:</b> log ao vivo, gravado também no banco a cada 0,5 s</li>
                 <li><b>Agente em Go:</b> binário único, conexão de saída e reenvio ao reconectar</li>
+              </ul>
+              <span class="pfeature-label wip-label">// em evolução</span>
+              <ul class="checks evolving">
+                <li><b>Regras de negócio:</b> revisão dos fluxos de execução, permissões e agendamento</li>
+                <li><b>Valor de mercado:</b> proposta de valor, público e posicionamento do produto</li>
+                <li><b>Técnico e segurança:</b> ajustes de arquitetura e proteção a cada versão</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="pcard pfeature pfeature-eco glass reveal" data-c="web">
+            <div class="pfeature-main">
+              <div class="pmeta">
+                <span>eco</span>
+                <span class="tool">microsserviço · FastAPI · <span class="state wip">em definição</span></span>
+              </div>
+              <h3>Eco: microsserviço de notificações</h3>
+              <p>
+                Serviço que vai centralizar os avisos do Maestro, começando pelo
+                alerta de falha definitiva de um robô. O desenho está em
+                definição: a implementação aguarda uma versão mais robusta do
+                Maestro, para que as próximas atualizações dele não interfiram
+                no funcionamento do Eco.
+              </p>
+              <span class="step-chips"><span class="chip-web">web</span><span class="chip-lead">arquitetura</span></span>
+              <div class="tags"><span class="tag">FastAPI</span><span class="tag">Pydantic</span><span class="tag">Microsserviço</span><span class="tag">Eventos</span></div>
+              <div class="go-row"><span class="go off">código ainda não público</span></div>
+            </div>
+            <div class="pfeature-side">
+              <span class="pfeature-label wip-label">// decisões em aberto</span>
+              <ul class="checks evolving">
+                <li><b>Contrato de eventos:</b> quais dados o Maestro publica e em que formato</li>
+                <li><b>Integração:</b> chamada direta à API ou fila de mensagens</li>
+                <li><b>Canais:</b> e-mail primeiro e quais entram depois</li>
+              </ul>
+              <span class="pfeature-label">// por que esperar o Maestro</span>
+              <ul class="checks">
+                <li>Estabilizar a API e os eventos do Maestro antes de depender deles</li>
+                <li>Versionar o contrato para que mudanças no Maestro não quebrem o Eco</li>
+                <li>Evitar retrabalho no serviço a cada nova versão do orquestrador</li>
               </ul>
             </div>
           </article>
@@ -455,16 +517,6 @@
               <div class="tags"><span class="tag">Django</span><span class="tag">OAuth 2.0</span><span class="tag">nh3</span></div>
               <a class="go" href="https://github.com/Zavan7/blog-zvlabs" target="_blank" rel="noopener">repositório →</a>
             </article>
-            <article class="pcard glass reveal" data-c="web">
-              <div class="pmeta">
-                <span>Eco</span>
-                <span class="state wip">em andamento</span>
-              </div>
-              <h3>Eco: microsserviço de notificações</h3>
-              <p>Notificações do Maestro extraídas para um serviço em FastAPI, desacoplado do orquestrador.</p>
-              <div class="tags"><span class="tag">FastAPI</span><span class="tag">Microsserviço</span></div>
-              <span class="go off">código ainda não público</span>
-            </article>
           </div>
         </div>
       </section>
@@ -498,6 +550,6 @@
       </div>
     </footer>
 
-    <script src="script.js?v=20261222i"></script>
+    <script src="script.js?v=20261222l"></script>
   </body>
 </html>
