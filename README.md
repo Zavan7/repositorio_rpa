@@ -1,24 +1,24 @@
 # Portfólio · Vitor Zavan
 
-Site estático (HTML, CSS e JavaScript puros) hospedado no GitHub Pages, com o mesmo tema visual do **Maestro**: IBM Plex, fundo azul petróleo, acento azul royal e janelas no estilo terminal.
+Site estático (HTML, CSS e JavaScript puros) hospedado no GitHub Pages. Identidade visual: IBM Plex, fundo azul petróleo, acento azul royal e detalhes de terminal.
 
 ## O que tem no site
 
-- **Hero** com o log simulado de uma execução do Maestro
-- **Maestro** em destaque: arquitetura (Django, Celery, Redis, Channels e agente em Go), recursos e decisões técnicas com trade-offs
-- **Perfil**: análise, regras de negócio, produto e liderança técnica (em desenvolvimento)
+- **Hero** pessoal com cargo rotativo e hélice de partículas em canvas (reage ao mouse e respeita `prefers-reduced-motion`)
+- **Sobre**: perfil analítico, regras de negócio, visão de produto e liderança técnica (em desenvolvimento)
 - **Experiência** e formação
-- **Projetos**: automações e backend (Blog, Eco) em cards compactos
-- **Stack** em três grupos
-- Contato, responsivo, com suporte a `prefers-reduced-motion`
+- **Projetos**: Maestro como card de destaque, automações e backend
+- **Skills** em três grupos
+- Contato e versão responsiva
 
 ## Estrutura
 
 ```text
 index.html               página única
-style.css                tema (tokens iguais aos do Maestro)
-script.js                menu, animações e terminal do hero
-images/logo-mark.svg     logo do Maestro, usado também como favicon
+style.css                tema
+script.js                menu, animações, cargo rotativo e canvas do hero
+images/vz-mark.svg       monograma pessoal, usado também como favicon
+images/logo-mark.svg     logo do Maestro
 ```
 
 ## Rodar localmente
