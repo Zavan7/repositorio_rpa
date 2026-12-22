@@ -72,6 +72,32 @@
     });
   }
 
+  /* ---------- Brilho que segue o mouse nos cartões de vidro ---------- */
+  document.querySelectorAll(".glass").forEach(function (el) {
+    el.addEventListener("pointermove", function (e) {
+      var r = el.getBoundingClientRect();
+      el.style.setProperty("--mx", e.clientX - r.left + "px");
+      el.style.setProperty("--my", e.clientY - r.top + "px");
+    });
+  });
+
+  /* ---------- Filtro de projetos por frente ---------- */
+  var filtros = document.querySelectorAll(".filter");
+  var cards = document.querySelectorAll("#projetos .pcard");
+
+  filtros.forEach(function (botao) {
+    botao.addEventListener("click", function () {
+      var f = botao.getAttribute("data-f");
+      filtros.forEach(function (b) {
+        b.setAttribute("aria-pressed", String(b === botao));
+      });
+      cards.forEach(function (card) {
+        var cats = (card.getAttribute("data-c") || "").split(" ");
+        card.hidden = !(f === "todos" || cats.indexOf(f) !== -1);
+      });
+    });
+  });
+
   /* ---------- Cargo rotativo no hero ---------- */
   var roleEl = document.getElementById("roleText");
   var cargos = [
