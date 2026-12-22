@@ -1202,8 +1202,27 @@ svg {
   padding: 1.5rem;
 }
 
-.pcard[hidden] {
-  display: none;
+/* hidden sempre vence, inclusive nos cards de destaque (display: grid) */
+[hidden] {
+  display: none !important;
+}
+
+.pcard.filtrado {
+  animation: refiltrar 0.4s ease;
+}
+
+@keyframes refiltrar {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.98);
+  }
+}
+
+.filter-count {
+  margin-left: 0.9rem;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
 }
 
 .pcard[data-c~="rpa"] {
