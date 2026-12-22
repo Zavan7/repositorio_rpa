@@ -780,6 +780,10 @@ svg {
   color: var(--accent-text);
 }
 
+.step a {
+  color: var(--accent-text);
+}
+
 /* ---------- Projetos ---------- */
 
 .filters {
