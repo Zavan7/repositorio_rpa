@@ -4,7 +4,7 @@ Site estático (HTML, CSS e JavaScript puros) hospedado no GitHub Pages. Identid
 
 ## O que tem no site
 
-- **Hero** pessoal com cargo rotativo e hélice de partículas em canvas (reage ao mouse e respeita `prefers-reduced-motion`)
+- **Hero** pessoal com cargo rotativo e um fluxo de RPA animado em canvas: dados (CRM, Excel, SQL, Web) passam pelo robô e pelas regras de negócio e saem como relatório, banco ou alerta, com retentativa em laranja. Reage ao mouse e respeita `prefers-reduced-motion`
 - **Sobre**: perfil analítico, regras de negócio, visão de produto e liderança técnica (em desenvolvimento)
 - **Experiência** e formação
 - **Projetos**: Maestro como card de destaque, automações e backend
