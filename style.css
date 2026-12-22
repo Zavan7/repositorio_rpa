@@ -1,6 +1,6 @@
 /* ==========================================================
-   Portfólio Vitor Zavan — tema Maestro / ZV Labs
-   Tokens idênticos aos do Maestro (static/css/base.css)
+   Portfólio Vitor Zavan
+   Identidade: IBM Plex, azul petróleo e azul royal
 ========================================================== */
 
 :root {
@@ -235,7 +235,7 @@ svg {
 }
 
 .menu a:hover,
-.menu a.ativo {
+  .menu a.ativo {
   color: var(--accent-text);
 }
 
@@ -262,7 +262,12 @@ svg {
 
 .hero {
   position: relative;
-  padding: clamp(3.5rem, 8vw, 6.5rem) 0 4.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: calc(100vh - 68px);
+  min-height: calc(100svh - 68px);
+  padding: clamp(2.5rem, 6vw, 4rem) 0 6rem;
 }
 
 .hero::before {
@@ -280,7 +285,7 @@ svg {
 
 .hero-grid {
   display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
+  grid-template-columns: 1.1fr 0.9fr;
   align-items: center;
   gap: clamp(2rem, 5vw, 4.5rem);
 }
@@ -317,10 +322,12 @@ svg {
 }
 
 .hero h1 {
-  margin-top: 1.4rem;
-  font-size: clamp(2rem, 4.3vw, 3.3rem);
-  letter-spacing: -0.04em;
-  line-height: 1.12;
+  margin-top: 1.6rem;
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: clamp(2.7rem, 6.4vw, 4.9rem);
+  letter-spacing: -0.035em;
+  line-height: 1.04;
 }
 
 .hero h1 em {
@@ -329,9 +336,10 @@ svg {
 }
 
 .hero-sub {
-  max-width: 590px;
+  max-width: 600px;
   margin-top: 1.5rem;
-  font-size: 1.08rem;
+  font-size: clamp(1.08rem, 1.6vw, 1.3rem);
+  line-height: 1.6;
   color: var(--text-soft);
 }
 
@@ -347,107 +355,119 @@ svg {
   margin-top: 2.1rem;
 }
 
-.hero .tags {
-  margin-top: 2rem;
-}
-
-/* ---------- Janela de terminal (assinatura do Maestro) ---------- */
-
-.term {
-  background: var(--card-bg);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  box-shadow:
-    0 30px 70px -20px rgba(0, 0, 0, 0.6),
-    0 0 0 1px rgba(123, 147, 255, 0.04);
-}
-
-.term-bar {
+.role {
   display: flex;
   align-items: center;
-  gap: 0.9rem;
-  padding: 0.7rem 1rem;
-  background: var(--surface);
-  border-bottom: 1px solid var(--border);
-}
-
-.dots {
-  display: flex;
-  gap: 0.4rem;
-}
-
-.dots i {
-  width: 11px;
-  height: 11px;
-  border-radius: 50%;
-  background: #ff5f57;
-}
-
-.dots i:nth-child(2) {
-  background: #febc2e;
-}
-
-.dots i:nth-child(3) {
-  background: #28c840;
-}
-
-.term-title {
+  gap: 0.7rem;
+  margin-top: 1.6rem;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
+}
+
+.role-slash {
   color: var(--text-muted);
 }
 
-.term-body {
-  padding: 1.2rem 1.3rem 1.4rem;
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  line-height: 1.85;
-  color: var(--text);
-}
-
-.hero .term-body {
-  min-height: 330px;
-}
-
-.ln {
-  display: block;
-  white-space: pre-wrap;
-  word-break: break-word;
-}
-
-.c-muted {
-  color: var(--text-muted);
-}
-
-.c-acc {
+.role-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.4rem;
+  padding: 0.35rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: rgba(19, 26, 38, 0.8);
+  font-size: 0.86rem;
+  white-space: nowrap;
   color: var(--accent-text);
 }
 
-.c-ok {
-  color: var(--success);
-}
-
-.c-warn {
-  color: var(--warning);
-}
-
-.c-err {
-  color: var(--error);
-}
-
-.cursor {
+.caret {
   display: inline-block;
-  width: 8px;
-  height: 1em;
-  margin-left: 2px;
-  vertical-align: -0.15em;
+  width: 2px;
+  height: 1.05em;
+  margin-left: 3px;
   background: var(--accent-text);
-  animation: blink 1s steps(2) infinite;
+  animation: piscar 1s steps(2) infinite;
 }
 
-@keyframes blink {
+@keyframes piscar {
   50% {
+    opacity: 0;
+  }
+}
+
+.hero-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.4rem;
+  margin-top: 1.8rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+}
+
+.hero-links a {
+  color: var(--text-soft);
+  transition: color var(--ease);
+}
+
+.hero-links a:hover {
+  color: var(--accent-text);
+}
+
+.hero-visual {
+  position: relative;
+  height: clamp(320px, 52vh, 520px);
+}
+
+.hero-visual canvas {
+  width: 100%;
+  height: 100%;
+}
+
+.scroll-hint {
+  position: absolute;
+  left: 50%;
+  bottom: 1.6rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  transform: translateX(-50%);
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.mouse {
+  display: flex;
+  justify-content: center;
+  width: 22px;
+  height: 34px;
+  padding-top: 6px;
+  border: 2px solid var(--text-muted);
+  border-radius: 12px;
+}
+
+.mouse i {
+  width: 3px;
+  height: 7px;
+  border-radius: 2px;
+  background: var(--text-muted);
+  animation: rolar 1.8s ease-in-out infinite;
+}
+
+@keyframes rolar {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  70% {
+    transform: translateY(9px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
     opacity: 0;
   }
 }
@@ -526,52 +546,13 @@ svg {
   color: var(--text-soft);
 }
 
-/* ---------- Maestro (destaque) ---------- */
-
-.feature {
-  display: grid;
-  gap: 1.6rem;
-}
-
-.feature-top {
-  display: grid;
-  grid-template-columns: 1.15fr 0.85fr;
-  gap: 1.6rem;
-}
+/* ---------- Painéis ---------- */
 
 .panel {
   background: var(--card-bg);
   border: 1px solid var(--border);
   border-radius: var(--radius-lg);
   padding: 1.8rem;
-}
-
-.maestro-head {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  margin-bottom: 1.2rem;
-}
-
-.maestro-head img {
-  width: 58px;
-  height: 58px;
-}
-
-.maestro-head h3 {
-  font-size: 1.55rem;
-}
-
-.badge {
-  display: inline-block;
-  padding: 0.12rem 0.55rem;
-  border: 1px solid var(--accent);
-  border-radius: 999px;
-  background: rgba(1, 20, 193, 0.25);
-  font-family: var(--font-mono);
-  font-size: 0.7rem;
-  color: var(--accent-text);
-  vertical-align: middle;
 }
 
 .panel > p {
@@ -587,112 +568,6 @@ svg {
   flex-wrap: wrap;
   gap: 0.7rem;
   margin-top: 1.6rem;
-}
-
-.diagram {
-  padding: 1.2rem;
-}
-
-.diagram svg {
-  width: 100%;
-  height: auto;
-}
-
-.dg-box {
-  fill: var(--surface);
-  stroke: var(--border-strong);
-  stroke-width: 1.2;
-}
-
-.dg-box.hot {
-  stroke: var(--accent-text);
-  fill: rgba(1, 20, 193, 0.18);
-}
-
-.dg-t {
-  font-family: var(--font-mono);
-  font-size: 13px;
-  font-weight: 600;
-  fill: #eef1f6;
-}
-
-.dg-s {
-  font-family: var(--font-mono);
-  font-size: 10.5px;
-  fill: var(--text-soft);
-}
-
-.dg-l {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  fill: var(--accent-text);
-}
-
-.dg-e {
-  fill: none;
-  stroke: var(--accent-text);
-  stroke-width: 1.4;
-  stroke-dasharray: 5 4;
-  animation: dash 1.2s linear infinite;
-}
-
-@keyframes dash {
-  to {
-    stroke-dashoffset: -18;
-  }
-}
-
-.features {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1rem;
-}
-
-.fcard {
-  padding: 1.4rem;
-  background: var(--card-bg);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-  transition:
-    border-color var(--ease),
-    transform var(--ease);
-}
-
-.fcard:hover {
-  border-color: var(--accent-text);
-  transform: translateY(-3px);
-}
-
-.fcard h4 {
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;
-  font-size: 0.93rem;
-  margin-bottom: 0.6rem;
-}
-
-.fcard h4 span {
-  color: var(--accent-text);
-}
-
-.fcard p {
-  font-size: 0.88rem;
-  color: var(--text-soft);
-}
-
-.section-sub {
-  margin-top: 1rem;
-}
-
-.section-sub h3 {
-  font-size: 1.15rem;
-  letter-spacing: -0.01em;
-}
-
-.section-sub p {
-  margin-top: 0.3rem;
-  font-size: 0.9rem;
-  color: var(--text-soft);
 }
 
 /* ---------- Perfil: negócio, dados e liderança ---------- */
@@ -808,6 +683,43 @@ svg {
 }
 
 /* ---------- Projetos ---------- */
+
+.pcard.pfeature {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 2rem;
+  margin-bottom: 1rem;
+  padding: 1.8rem;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(1, 20, 193, 0.18), transparent 55%),
+    var(--card-bg);
+}
+
+.pfeature-main {
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.pfeature h3 {
+  font-size: 1.25rem;
+}
+
+.pfeature-side {
+  padding-left: 2rem;
+  border-left: 1px solid var(--border);
+}
+
+.pfeature-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--text-muted);
+}
+
+.pfeature .checks b {
+  color: var(--text);
+  font-weight: 600;
+}
 
 .projects {
   display: grid;
@@ -952,8 +864,6 @@ svg {
   padding: 0.25rem 0.65rem;
 }
 
-/* ---------- Atividade GitHub ---------- */
-
 /* ---------- Trajetória ---------- */
 
 .timeline {
@@ -1027,8 +937,6 @@ svg {
   content: "→ ";
   color: var(--accent-text);
 }
-
-/* ---------- Certificados ---------- */
 
 /* ---------- Contato ---------- */
 
@@ -1123,13 +1031,33 @@ svg {
 /* ---------- Responsivo ---------- */
 
 @media (max-width: 1000px) {
+  .hero {
+    min-height: 0;
+  }
+
+  .hero-visual {
+    height: 300px;
+  }
+
+  .scroll-hint {
+    display: none;
+  }
+
+  .pcard.pfeature {
+    grid-template-columns: 1fr;
+  }
+
+  .pfeature-side {
+    padding: 1.4rem 0 0;
+    border-left: 0;
+    border-top: 1px solid var(--border);
+  }
+
   .hero-grid,
-  .feature-top,
   .study {
     grid-template-columns: 1fr;
   }
 
-  .features,
   .projects,
   .stack {
     grid-template-columns: repeat(2, 1fr);
@@ -1183,8 +1111,12 @@ svg {
 }
 
 @media (max-width: 640px) {
+  .role-chip {
+    font-size: 0.74rem;
+    padding-inline: 0.8rem;
+  }
+
   .pillars,
-  .features,
   .projects,
   .stack,
   .step ul {
@@ -1193,9 +1125,5 @@ svg {
 
   .brand small {
     display: none;
-  }
-
-  .term-body {
-    font-size: 0.72rem;
   }
 }

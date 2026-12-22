@@ -7,26 +7,26 @@
     <title>Vitor Zavan | Desenvolvedor Python · RPA · Backend</title>
     <meta
       name="description"
-      content="Vitor Zavan, desenvolvedor Python pleno em RPA e backend. Automações em operação real e o Maestro, orquestrador de robôs em Django, Celery, Redis, WebSocket e agente em Go. Perfil analítico, regras de negócio e liderança técnica em desenvolvimento."
+      content="Vitor Zavan, desenvolvedor Python pleno em RPA e backend. Automações de processos críticos em operação real, perfil analítico, foco em regras de negócio e liderança técnica em desenvolvimento."
     />
     <meta name="theme-color" content="#17212f" />
-    <link rel="icon" type="image/svg+xml" href="images/logo-mark.svg" />
+    <link rel="icon" type="image/svg+xml" href="images/vz-mark.svg" />
 
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Vitor Zavan | Python · RPA · Backend" />
     <meta
       property="og:description"
-      content="Automações em operação real e o Maestro, orquestrador de RPA em Django com agente em Go. Arquitetura, decisões técnicas e experiência."
+      content="Desenvolvedor Python que automatiza processos críticos e constrói backends com foco em regras de negócio, dados e resultado."
     />
     <meta name="twitter:card" content="summary" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css?v=20261222c" />
+    <link rel="stylesheet" href="style.css?v=20261222d" />
     <script>
       document.documentElement.classList.add("js");
     </script>
@@ -38,8 +38,8 @@
     <header class="header">
       <nav class="nav wrap" aria-label="Principal">
         <a class="brand" href="#inicio">
-          <img src="images/logo-mark.svg" alt="" width="34" height="34" />
-          <span>vitor.zavan <small>/ zv labs</small></span>
+          <img src="images/vz-mark.svg" alt="" width="34" height="34" />
+          <span>vitor zavan</span>
         </a>
 
         <button
@@ -53,12 +53,11 @@
         </button>
 
         <div class="menu" id="menu">
-          <a href="#maestro">Maestro</a>
-          <a href="#perfil">Perfil</a>
+          <a href="#sobre">Sobre</a>
           <a href="#experiencia">Experiência</a>
           <a href="#projetos">Projetos</a>
-          <a href="#stack">Stack</a>
-          <a class="btn btn-primary" href="#contato">Contato</a>
+          <a href="#skills">Skills</a>
+          <a class="btn btn-primary" href="#contato">Vamos conversar</a>
         </div>
       </nav>
     </header>
@@ -67,62 +66,43 @@
       <!-- ================= HERO ================= -->
       <section class="hero" id="inicio">
         <div class="wrap hero-grid">
-          <div>
-            <span class="status"
-              ><i class="pulse"></i> aberto a oportunidades · Python · RPA · backend</span
-            >
+          <div class="hero-copy">
+            <span class="status"><i class="pulse"></i> disponível para oportunidades</span>
 
-            <h1>
-              Automações que rodam sozinhas
-              <em>e falham com segurança.</em>
-            </h1>
+            <h1>Olá, eu sou o <em>Vitor.</em></h1>
 
             <p class="hero-sub">
-              Desenvolvedor <strong>Python</strong> em <strong>RPA e backend</strong>.
-              Desde 2025 mantenho automações de processos críticos em operação
-              real e projetei o <strong>Maestro</strong>, orquestrador de robôs
-              com fila, agendamento e agente em Go. Perfil analítico, foco em
-              regras de negócio e liderança técnica em desenvolvimento.
+              Desenvolvedor Python que automatiza processos críticos e constrói
+              backends com foco em <strong>regras de negócio</strong>,
+              <strong>dados</strong> e <strong>resultado</strong>.
+            </p>
+
+            <p class="role">
+              <span class="role-slash">//</span>
+              <span class="role-chip"><span id="roleText">Desenvolvedor Python · RPA · Backend</span><i class="caret" aria-hidden="true"></i></span>
             </p>
 
             <div class="cta">
-              <a class="btn btn-primary" href="#maestro">Ver o Maestro →</a>
-              <a
-                class="btn"
-                href="https://www.linkedin.com/in/vitor-zavan-831907297/"
-                target="_blank"
-                rel="noopener"
-                >LinkedIn</a
-              >
-              <a
-                class="btn"
-                href="https://github.com/Zavan7"
-                target="_blank"
-                rel="noopener"
-                >GitHub</a
-              >
+              <a class="btn btn-primary" href="#projetos">Ver projetos ↓</a>
+              <a class="btn" href="#contato">Fale comigo</a>
             </div>
 
-            <div class="tags">
-              <span class="tag">Python</span>
-              <span class="tag">Django</span>
-              <span class="tag">Celery + Redis</span>
-              <span class="tag">WebSocket</span>
-              <span class="tag">Go</span>
-              <span class="tag">Playwright</span>
-              <span class="tag">SQL</span>
-              <span class="tag">Docker</span>
+            <div class="hero-links">
+              <a href="https://www.linkedin.com/in/vitor-zavan-831907297/" target="_blank" rel="noopener">LinkedIn ↗</a>
+              <a href="https://github.com/Zavan7" target="_blank" rel="noopener">GitHub ↗</a>
+              <a href="https://cursos.alura.com.br/user/vitorzavanj" target="_blank" rel="noopener">Certificados ↗</a>
             </div>
           </div>
 
-          <div class="term" aria-label="Simulação do log de uma execução no Maestro">
-            <div class="term-bar">
-              <div class="dots"><i></i><i></i><i></i></div>
-              <span class="term-title">maestro — execução #1042 (log ao vivo)</span>
-            </div>
-            <div class="term-body" id="heroTerm" aria-live="off"></div>
+          <div class="hero-visual" aria-hidden="true">
+            <canvas id="heroCanvas"></canvas>
           </div>
         </div>
+
+        <a class="scroll-hint" href="#sobre" aria-label="Rolar para Sobre">
+          <span class="mouse"><i></i></span>
+          <span>scroll</span>
+        </a>
       </section>
 
       <!-- ================= NÚMEROS ================= -->
@@ -133,188 +113,31 @@
             <span>RPA em operação real (HCosta)</span>
           </div>
           <div class="kpi">
-            <b>Python + Go</b>
-            <span>orquestrador e agente distribuído</span>
+            <b>Python · SQL</b>
+            <span>automação e dados</span>
           </div>
           <div class="kpi">
-            <b>v1.1.0</b>
-            <span>Maestro versionado (SemVer + changelog)</span>
+            <b>Django · Go</b>
+            <span>backend e serviços</span>
           </div>
           <div class="kpi">
-            <b>RBAC</b>
-            <span>permissões por grupo e login protegido</span>
+            <b>Liderança</b>
+            <span>técnica, em formação</span>
           </div>
         </div>
       </div>
 
-      <!-- ================= MAESTRO ================= -->
-      <section class="section" id="maestro">
+      <!-- ================= SOBRE ================= -->
+      <section class="section" id="sobre">
         <div class="wrap">
           <div class="section-head reveal">
-            <p class="eyebrow">projeto principal</p>
-            <h2>Maestro: orquestrador de automações RPA</h2>
+            <p class="eyebrow">sobre mim</p>
+            <h2>Mais do que código</h2>
             <p>
-              Plataforma que cadastra, executa, agenda e audita robôs. Desenhei
-              a arquitetura, implementei backend e agente e conduzo o projeto
-              como produto, com escopo por versão, changelog e testes.
-            </p>
-          </div>
-
-          <div class="feature">
-            <div class="feature-top">
-              <div class="panel reveal">
-                <div class="maestro-head">
-                  <img src="images/logo-mark.svg" alt="Logo do Maestro" />
-                  <div>
-                    <h3>Maestro <span class="badge">v1.1.0</span></h3>
-                    <span class="c-muted" style="font-family: var(--font-mono); font-size: 0.74rem"
-                      >arquitetura, backend e agente: autoria própria</span
-                    >
-                  </div>
-                </div>
-
-                <ul class="checks">
-                  <li>Log ao vivo por WebSocket, gravado também no banco</li>
-                  <li>Timeout, retentativa e cancelamento real por robô</li>
-                  <li>Ambiente isolado por robô (uv, poetry, pip…)</li>
-                  <li>Permissões por grupo e bloqueio de força bruta</li>
-                  <li>Agente em Go restrito à pasta aprovada</li>
-                  <li>Agendador e tela de status do sistema</li>
-                </ul>
-
-                <div class="tags">
-                  <span class="tag">Django</span>
-                  <span class="tag">Celery</span>
-                  <span class="tag">Redis</span>
-                  <span class="tag">Channels / Daphne</span>
-                  <span class="tag">Go</span>
-                  <span class="tag">Docker</span>
-                  <span class="tag">django-axes</span>
-                  <span class="tag">uv</span>
-                </div>
-
-                <div class="links">
-                  <a
-                    class="btn btn-primary"
-                    href="https://github.com/Zavan7/maestro-zavan"
-                    target="_blank"
-                    rel="noopener"
-                    >Ver repositório</a
-                  >
-                  <a
-                    class="btn"
-                    href="https://github.com/Zavan7/maestro-zavan/blob/main/CHANGELOG.md"
-                    target="_blank"
-                    rel="noopener"
-                    >Changelog</a
-                  >
-                </div>
-              </div>
-
-              <div class="panel diagram reveal">
-                <svg
-                  viewBox="0 0 560 330"
-                  role="img"
-                  aria-labelledby="dgTitle dgDesc"
-                >
-                  <title id="dgTitle">Arquitetura do Maestro</title>
-                  <desc id="dgDesc">
-                    O navegador fala com o Django e o Daphne por HTTP e
-                    WebSocket. O Django enfileira tarefas no Redis, que
-                    alimenta o worker Celery e o agendador. Um agente em Go
-                    recebe ordens por WebSocket e executa os robôs.
-                  </desc>
-
-                  <defs>
-                    <marker
-                      id="seta"
-                      viewBox="0 0 10 10"
-                      refX="8"
-                      refY="5"
-                      markerWidth="7"
-                      markerHeight="7"
-                      orient="auto-start-reverse"
-                    >
-                      <path d="M0 0 L10 5 L0 10 z" fill="#7b93ff" />
-                    </marker>
-                  </defs>
-
-                  <rect class="dg-box" x="10" y="130" width="120" height="64" rx="8" />
-                  <text class="dg-t" x="70" y="157" text-anchor="middle">Navegador</text>
-                  <text class="dg-s" x="70" y="176" text-anchor="middle">painel + log</text>
-
-                  <rect class="dg-box hot" x="190" y="130" width="140" height="64" rx="8" />
-                  <text class="dg-t" x="260" y="157" text-anchor="middle">Django</text>
-                  <text class="dg-s" x="260" y="176" text-anchor="middle">Daphne · Channels</text>
-
-                  <rect class="dg-box" x="400" y="130" width="130" height="64" rx="8" />
-                  <text class="dg-t" x="465" y="157" text-anchor="middle">Redis</text>
-                  <text class="dg-s" x="465" y="176" text-anchor="middle">fila + canal de log</text>
-
-                  <rect class="dg-box" x="360" y="20" width="170" height="64" rx="8" />
-                  <text class="dg-t" x="445" y="47" text-anchor="middle">Worker Celery</text>
-                  <text class="dg-s" x="445" y="66" text-anchor="middle">+ agendador</text>
-
-                  <rect class="dg-box hot" x="360" y="250" width="170" height="64" rx="8" />
-                  <text class="dg-t" x="445" y="277" text-anchor="middle">Agente em Go</text>
-                  <text class="dg-s" x="445" y="296" text-anchor="middle">roda os robôs Python</text>
-
-                  <path class="dg-e" d="M130 162 H190" marker-end="url(#seta)" marker-start="url(#seta)" />
-                  <path class="dg-e" d="M330 162 H400" marker-end="url(#seta)" />
-                  <path class="dg-e" d="M465 130 V84" marker-end="url(#seta)" />
-                  <path class="dg-e" d="M260 194 V282 H360" marker-end="url(#seta)" marker-start="url(#seta)" />
-
-                  <text class="dg-l" x="160" y="150" text-anchor="middle">HTTP/WS</text>
-                  <text class="dg-l" x="365" y="150" text-anchor="middle">tarefas</text>
-                  <text class="dg-l" x="475" y="112">executa</text>
-                  <text class="dg-l" x="268" y="236">WebSocket + token</text>
-                </svg>
-              </div>
-            </div>
-
-            <div class="section-sub reveal">
-              <h3>Decisões técnicas e trade-offs</h3>
-              <p>O porquê de cada peça e o que ela custou.</p>
-            </div>
-
-            <div class="features">
-              <article class="fcard reveal">
-                <h4><span>▸</span> Celery + Redis</h4>
-                <p>
-                  Tira o robô do ciclo HTTP, dá timeout e retentativa e escala
-                  workers sem mexer no Django. Custo: mais um serviço para
-                  monitorar.
-                </p>
-              </article>
-              <article class="fcard reveal">
-                <h4><span>▸</span> WebSocket, não polling</h4>
-                <p>
-                  Log em tempo real sem sobrecarregar o servidor. Como o socket
-                  não guarda histórico, o log também é gravado a cada 0,5 s.
-                </p>
-              </article>
-              <article class="fcard reveal">
-                <h4><span>▸</span> Agente em Go</h4>
-                <p>
-                  Binário único na máquina do cliente, conexão de saída (sem
-                  abrir porta) e reenvio do que não entregou ao reconectar.
-                </p>
-              </article>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================= PERFIL ================= -->
-      <section class="section alt" id="perfil">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <p class="eyebrow">além do código</p>
-            <h2>Negócio, dados e liderança</h2>
-            <p>
-              Começo pela regra de negócio e pelos dados, e só depois escolho a
-              ferramenta. Entendo o processo, questiono o requisito e ajudo a
-              decidir o que vale automatizar.
+              Sou desenvolvedor Python e trabalho com automação de processos
+              críticos desde 2025. Começo pela regra de negócio e pelos dados,
+              e só depois escolho a ferramenta: entendo o processo, questiono o
+              requisito e ajudo a decidir o que vale automatizar.
             </p>
           </div>
 
@@ -355,7 +178,7 @@
       </section>
 
       <!-- ================= EXPERIÊNCIA ================= -->
-      <section class="section" id="experiencia">
+      <section class="section alt" id="experiencia">
         <div class="wrap">
           <div class="section-head reveal">
             <p class="eyebrow">git log --oneline</p>
@@ -396,16 +219,50 @@
       </section>
 
       <!-- ================= PROJETOS ================= -->
-      <section class="section alt" id="projetos">
+      <section class="section" id="projetos">
         <div class="wrap">
           <div class="section-head reveal">
             <p class="eyebrow">ls projetos/</p>
             <h2>Projetos</h2>
             <p>
-              Automações e sistemas com o mesmo padrão: Page Object,
+              Automações e sistemas com o mesmo padrão: arquitetura clara,
               configuração por ambiente, logs estruturados e falha tratada.
             </p>
           </div>
+
+          <article class="pcard pfeature reveal">
+            <div class="pfeature-main">
+              <div class="pmeta">
+                <span>maestro-zavan</span>
+                <span class="tool">projeto autoral · v1.1.0</span>
+              </div>
+              <h3>Maestro: orquestrador de automações RPA</h3>
+              <p>
+                Plataforma que cadastra, executa, agenda e audita robôs. Desenhei
+                a arquitetura e implementei backend e agente, com escopo por
+                versão, changelog e testes.
+              </p>
+              <div class="tags">
+                <span class="tag">Django</span>
+                <span class="tag">Celery + Redis</span>
+                <span class="tag">Channels</span>
+                <span class="tag">Go</span>
+                <span class="tag">Docker</span>
+              </div>
+              <div class="go-row">
+                <a href="https://github.com/Zavan7/maestro-zavan" target="_blank" rel="noopener">repositório →</a>
+                <a href="https://github.com/Zavan7/maestro-zavan/blob/main/CHANGELOG.md" target="_blank" rel="noopener">changelog →</a>
+              </div>
+            </div>
+            <div class="pfeature-side">
+              <span class="pfeature-label">decisões técnicas</span>
+              <ul class="checks">
+                <li><b>Celery + Redis:</b> robô fora do ciclo HTTP, com timeout e retentativa</li>
+                <li><b>WebSocket:</b> log ao vivo, gravado também no banco a cada 0,5 s</li>
+                <li><b>Agente em Go:</b> binário único, conexão de saída e reenvio ao reconectar</li>
+              </ul>
+            </div>
+          </article>
 
           <div class="projects">
             <article class="pcard reveal">
@@ -499,11 +356,11 @@
       </section>
 
       <!-- ================= STACK ================= -->
-      <section class="section" id="stack">
+      <section class="section alt" id="skills">
         <div class="wrap">
           <div class="section-head reveal">
-            <p class="eyebrow">cat stack.txt</p>
-            <h2>Stack</h2>
+            <p class="eyebrow">cat skills.txt</p>
+            <h2>Skills</h2>
           </div>
 
           <div class="stack">
@@ -568,12 +425,12 @@
 
     <footer class="footer">
       <div class="wrap">
-        <span>© 2026 Vitor Zavan · ZV Labs</span>
-        <span>HTML, CSS e JS puros · hospedado no GitHub Pages</span>
+        <span>© 2026 Vitor Zavan</span>
+        <span>HTML, CSS e JS puros · GitHub Pages</span>
         <a href="#inicio">voltar ao topo ↑</a>
       </div>
     </footer>
 
-    <script src="script.js?v=20261222c"></script>
+    <script src="script.js?v=20261222d"></script>
   </body>
 </html>
