@@ -663,6 +663,10 @@ svg {
   gap: 0.5rem 1.5rem;
 }
 
+.checks.two .full {
+  grid-column: 1 / -1;
+}
+
 .checks li {
   position: relative;
   padding-left: 1.3rem;
@@ -733,6 +737,10 @@ svg {
 
 .chip-dados {
   color: var(--success);
+}
+
+.chip-neg {
+  color: var(--text-soft);
 }
 
 /* ---------- Três frentes (skills) ---------- */
