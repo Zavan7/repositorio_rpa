@@ -81,6 +81,40 @@
     });
   });
 
+  /* ---------- Abas do Sobre (RPA, Django, FastAPI, IA, Liderança) ---------- */
+  var abas = Array.prototype.slice.call(document.querySelectorAll(".dtab"));
+
+  function abrirAba(aba, focar) {
+    abas.forEach(function (outra) {
+      var ativa = outra === aba;
+      outra.setAttribute("aria-selected", String(ativa));
+      outra.tabIndex = ativa ? 0 : -1;
+      var painel = document.getElementById(outra.getAttribute("aria-controls"));
+      if (painel) painel.hidden = !ativa;
+    });
+    if (focar) aba.focus();
+  }
+
+  if (abas.length) {
+    abrirAba(abas[0], false);
+    abas.forEach(function (aba, i) {
+      aba.addEventListener("click", function () {
+        abrirAba(aba, false);
+      });
+      aba.addEventListener("keydown", function (e) {
+        var alvo = null;
+        if (e.key === "ArrowRight") alvo = abas[(i + 1) % abas.length];
+        if (e.key === "ArrowLeft") alvo = abas[(i - 1 + abas.length) % abas.length];
+        if (e.key === "Home") alvo = abas[0];
+        if (e.key === "End") alvo = abas[abas.length - 1];
+        if (alvo) {
+          e.preventDefault();
+          abrirAba(alvo, true);
+        }
+      });
+    });
+  }
+
   /* ---------- Filtro de projetos por frente ---------- */
   var filtros = document.querySelectorAll(".filter");
   var cards = document.querySelectorAll("#projetos .pcard");

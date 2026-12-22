@@ -26,7 +26,7 @@
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css?v=20261222f" />
+    <link rel="stylesheet" href="style.css?v=20261222g" />
     <script>
       document.documentElement.classList.add("js");
     </script>
@@ -196,40 +196,114 @@
 
       <!-- ================= SOBRE ================= -->
       <section class="section" id="sobre">
-        <div class="wrap about">
-          <div class="shead reveal">
-            <span class="kicker"><b>02</b> // sobre</span>
-            <h2>Mais do que <em>código.</em></h2>
-            <p>
-              Sou desenvolvedor Python e trabalho com automação de processos
-              críticos desde 2025. Começo pela regra de negócio e pelos dados,
-              e só depois escolho a ferramenta: entendo o processo, questiono o
-              requisito e ajudo a decidir o que vale automatizar.
-            </p>
-          </div>
+        <div class="wrap">
+          <div class="about">
+            <div class="about-copy">
+              <div class="shead reveal">
+                <span class="kicker"><b>02</b> // sobre</span>
+                <h2>Do processo manual ao <em>sistema que se sustenta.</em></h2>
+              </div>
+              <div class="bio reveal">
+                <p>
+                  Sou o Vitor, desenvolvedor Python. Desde 2025 mantenho
+                  <strong>automações de processos críticos em operação real</strong>
+                  na HCosta: entendo a regra de negócio com quem opera, trato os
+                  dados e entrego robôs que rodam todo dia, com monitoramento e
+                  registro de cada execução.
+                </p>
+                <p>
+                  Fora da operação, construo o ecossistema que sustenta essas
+                  automações: o <strong>Maestro</strong>, orquestrador em
+                  <strong>Django</strong> com agente em Go, e o
+                  <strong>Eco</strong>, microsserviço em <strong>FastAPI</strong>.
+                  Uso <strong>IA</strong> como acelerador no desenvolvimento e
+                  venho desenvolvendo meu perfil de
+                  <strong>liderança técnica</strong>.
+                </p>
+              </div>
 
-          <div class="pillars">
-            <article class="pillar glass reveal">
-              <span class="pillar-n">01</span>
-              <div>
-                <h3>Perfil analítico</h3>
-                <p>SQL e dados para medir volume, gargalos e exceções antes de automatizar.</p>
+              <ul class="principles reveal">
+                <li><b>Antes de codar</b> entendo o processo, a regra e o dado</li>
+                <li><b>Ao desenhar</b> separo responsabilidades e defino contratos</li>
+                <li><b>Ao entregar</b> testo, versiono e documento o porquê</li>
+                <li><b>Em produção</b> acompanho logs, falhas e resultado</li>
+              </ul>
+            </div>
+
+            <div class="deep glass reveal">
+              <div class="dtabs" role="tablist" aria-label="Áreas de atuação">
+                <button class="dtab t-rpa" id="tab-d-rpa" role="tab" aria-controls="d-rpa" aria-selected="true"><i></i>RPA</button>
+                <button class="dtab t-web" id="tab-d-django" role="tab" aria-controls="d-django" aria-selected="false" tabindex="-1"><i></i>Django</button>
+                <button class="dtab t-api" id="tab-d-fastapi" role="tab" aria-controls="d-fastapi" aria-selected="false" tabindex="-1"><i></i>FastAPI</button>
+                <button class="dtab t-ia" id="tab-d-ia" role="tab" aria-controls="d-ia" aria-selected="false" tabindex="-1"><i></i>IA</button>
+                <button class="dtab t-lead" id="tab-d-lead" role="tab" aria-controls="d-lead" aria-selected="false" tabindex="-1"><i></i>Liderança</button>
               </div>
-            </article>
-            <article class="pillar glass reveal">
-              <span class="pillar-n">02</span>
-              <div>
-                <h3>Regras de negócio</h3>
-                <p>Levanto exceções e critérios com quem opera e transformo em fluxo e tratamento de erro.</p>
+              <div class="dpanel t-rpa" id="d-rpa" role="tabpanel" aria-labelledby="tab-d-rpa" tabindex="0">
+                <span class="dpanel-k">// rpa · em produção desde 2025</span>
+                <h3>Robôs que a operação não precisa vigiar</h3>
+                <p>Na HCosta, transformo processos manuais em robôs Python que acessam sistemas, extraem e tratam dados e entregam relatórios no prazo. Cada robô é pensado como um serviço: tem entrada e saída definidas, falha de forma previsível e deixa rastro para quem precisa investigar.</p>
+                <span class="dpanel-sub">// na prática</span>
+                <ul class="checks">
+                  <li>Playwright e Selenium organizados em Page Objects, com espera automática no lugar de pausas fixas</li>
+                  <li>pandas, OpenPyXL e SQL para tratar, validar e consolidar bases antes de gerar o resultado</li>
+                  <li>Timeout, retentativa, logs estruturados em JSON e códigos de saída que o orquestrador interpreta</li>
+                  <li>Credenciais e configuração fora do código, por ambiente</li>
+                </ul>
+                <div class="evidence"><span class="evidence-l">onde:</span><a href="#experiencia">HCosta</a><a href="https://github.com/Zavan7/Diario-de-Bordo" target="_blank" rel="noopener">Diário de Bordo</a><a href="https://github.com/Zavan7/Automa-o-Download-via-CRM" target="_blank" rel="noopener">Download via CRM</a><a href="https://github.com/Zavan7/desafio_rpa_seis" target="_blank" rel="noopener">Contrato robô ↔ orquestrador</a></div>
               </div>
-            </article>
-            <article class="pillar glass reveal">
-              <span class="pillar-n">03</span>
-              <div>
-                <h3>Visão de produto</h3>
-                <p>Escopo, prioridade e acompanhamento depois que a entrega vai para produção.</p>
+              <div class="dpanel t-web" id="d-django" role="tabpanel" aria-labelledby="tab-d-django" tabindex="0">
+                <span class="dpanel-k">// django · backend dos meus produtos</span>
+                <h3>Do modelo de dados ao tempo real</h3>
+                <p>Django é a base do Maestro e do Blog ZV Labs. No Maestro, a execução dos robôs sai do ciclo HTTP e vai para filas, o log chega ao navegador por WebSocket enquanto o robô roda e o acesso é controlado por perfil. Tudo sobe com Docker Compose e evolui por versões com changelog.</p>
+                <span class="dpanel-sub">// na prática</span>
+                <ul class="checks">
+                  <li>Celery e Redis para fila, agendamento, timeout e retentativa por tarefa</li>
+                  <li>Channels e Daphne para log ao vivo, com persistência para quem chega no meio</li>
+                  <li>Permissões por grupo, bloqueio de força bruta (django-axes) e segredos isolados dos robôs</li>
+                  <li>OAuth 2.0 com allauth e Markdown sanitizado (nh3) no Blog</li>
+                </ul>
+                <div class="evidence"><span class="evidence-l">onde:</span><a href="https://github.com/Zavan7/maestro-zavan" target="_blank" rel="noopener">Maestro</a><a href="https://github.com/Zavan7/blog-zvlabs" target="_blank" rel="noopener">Blog ZV Labs</a></div>
               </div>
-            </article>
+              <div class="dpanel t-api" id="d-fastapi" role="tabpanel" aria-labelledby="tab-d-fastapi" tabindex="0">
+                <span class="dpanel-k">// fastapi · serviços desacoplados</span>
+                <h3>Cada peça com uma responsabilidade</h3>
+                <p>Quando uma parte do sistema precisa evoluir sozinha, ela vira um serviço. O Eco nasceu assim: as notificações saem de dentro do Maestro e passam a ser um microsserviço em FastAPI, com contrato próprio, sem acoplar o orquestrador ao canal de envio.</p>
+                <span class="dpanel-sub">// na prática</span>
+                <ul class="checks">
+                  <li>APIs assíncronas com validação de entrada e saída via Pydantic</li>
+                  <li>Contrato claro entre serviços: o Maestro publica o evento, o Eco decide como avisar</li>
+                  <li>Primeiro caso de uso: alerta de falha definitiva de um robô</li>
+                  <li>Novos canais entram sem mexer no orquestrador</li>
+                </ul>
+                <div class="evidence"><span class="evidence-l">onde:</span><span>Eco · em andamento</span><a href="https://github.com/Zavan7/maestro-zavan" target="_blank" rel="noopener">Maestro</a></div>
+              </div>
+              <div class="dpanel t-ia" id="d-ia" role="tabpanel" aria-labelledby="tab-d-ia" tabindex="0">
+                <span class="dpanel-k">// ia · acelerador no desenvolvimento</span>
+                <h3>IA no fluxo de trabalho, com revisão crítica</h3>
+                <p>Uso assistentes e agentes de código, como o Claude Code, para pesquisar, prototipar, revisar e documentar mais rápido. Trato a IA como um par de programação: dou contexto e requisitos claros, e nada vai para produção sem eu entender, testar e revisar o que foi gerado.</p>
+                <span class="dpanel-sub">// na prática</span>
+                <ul class="checks">
+                  <li>Agentes de código no dia a dia, de protótipos a refatorações</li>
+                  <li>Contexto e requisitos bem definidos antes de pedir, como numa boa especificação</li>
+                  <li>Revisão humana obrigatória: teste, leitura do código e responsabilidade pela entrega</li>
+                  <li>Estudo de IA aplicada ao trabalho e à liderança</li>
+                </ul>
+                <div class="evidence"><span class="evidence-l">formação:</span><a href="https://cursos.alura.com.br/user/vitorzavanj" target="_blank" rel="noopener">IA no trabalho: assistentes e agentes</a><a href="https://cursos.alura.com.br/user/vitorzavanj" target="_blank" rel="noopener">Liderança na era da IA</a><a href="https://cursos.alura.com.br/user/vitorzavanj" target="_blank" rel="noopener">Claude Code</a></div>
+              </div>
+              <div class="dpanel t-lead" id="d-lead" role="tabpanel" aria-labelledby="tab-d-lead" tabindex="0">
+                <span class="dpanel-k">// liderança técnica <span class="state wip">em desenvolvimento</span></span>
+                <h3>Liderança técnica em construção</h3>
+                <p>É o perfil que estou desenvolvendo de forma intencional: estudo estruturado na Carreira Liderança da Alura e prática no Maestro, onde cuido do escopo, das decisões e da comunicação. A ideia é ser a ponte entre o que o negócio precisa e o que a engenharia consegue entregar bem.</p>
+                <span class="dpanel-sub">// na prática</span>
+                <ul class="checks">
+                  <li>Decisões técnicas registradas com o porquê e o custo de cada escolha</li>
+                  <li>Escopo e prioridade definidos por versão, com SemVer e changelog</li>
+                  <li>Trade-offs explicados em linguagem de negócio para quem não é técnico</li>
+                  <li>Código e documentação pensados para quem vai manter depois</li>
+                </ul>
+                <div class="evidence"><span class="evidence-l">estudando:</span><a href="https://cursos.alura.com.br/user/vitorzavanj" target="_blank" rel="noopener">Tech Lead</a><a href="https://cursos.alura.com.br/user/vitorzavanj" target="_blank" rel="noopener">Perfis de Liderança</a><a href="https://cursos.alura.com.br/user/vitorzavanj" target="_blank" rel="noopener">Autoliderança</a><a href="https://cursos.alura.com.br/user/vitorzavanj" target="_blank" rel="noopener">Gestão de Processos: Lean e RPA</a></div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
@@ -426,6 +500,6 @@
       </div>
     </footer>
 
-    <script src="script.js?v=20261222f"></script>
+    <script src="script.js?v=20261222g"></script>
   </body>
 </html>
