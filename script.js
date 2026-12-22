@@ -118,19 +118,42 @@
   /* ---------- Filtro de projetos por frente ---------- */
   var filtros = document.querySelectorAll(".filter");
   var cards = document.querySelectorAll("#projetos .pcard");
+  var contador = document.getElementById("filterCount");
+  var nomesFiltro = { todos: "", rpa: " de rpa", web: " de web", lead: " com liderança" };
+
+  function aplicarFiltro(f) {
+    var visiveis = 0;
+    cards.forEach(function (card) {
+      var cats = (card.getAttribute("data-c") || "").split(" ");
+      var mostrar = f === "todos" || cats.indexOf(f) !== -1;
+      card.hidden = !mostrar;
+      card.classList.remove("filtrado");
+      if (mostrar) {
+        visiveis += 1;
+        card.classList.add("in");
+        // reinicia a animação para dar retorno visual a cada clique
+        void card.offsetWidth;
+        card.classList.add("filtrado");
+      }
+    });
+    if (contador) {
+      contador.textContent = visiveis + (visiveis === 1 ? " projeto" : " projetos") + (nomesFiltro[f] || "");
+    }
+  }
 
   filtros.forEach(function (botao) {
     botao.addEventListener("click", function () {
-      var f = botao.getAttribute("data-f");
       filtros.forEach(function (b) {
         b.setAttribute("aria-pressed", String(b === botao));
       });
-      cards.forEach(function (card) {
-        var cats = (card.getAttribute("data-c") || "").split(" ");
-        card.hidden = !(f === "todos" || cats.indexOf(f) !== -1);
-      });
+      aplicarFiltro(botao.getAttribute("data-f"));
     });
   });
+
+  if (filtros.length) {
+    var inicial = cards.length;
+    if (contador) contador.textContent = inicial + " projetos";
+  }
 
   /* ---------- Cargo rotativo no hero ---------- */
   var roleEl = document.getElementById("roleText");
