@@ -2,7 +2,6 @@
 (function () {
   "use strict";
 
-  var GITHUB_USER = "Zavan7";
   var reduzMovimento = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
   /* ---------- Menu mobile ---------- */
@@ -124,77 +123,4 @@
   }
 
   escreverTerminal();
-
-  /* ---------- Filtro de projetos ---------- */
-  var chips = document.querySelectorAll(".chip");
-  var cards = document.querySelectorAll(".pcard");
-
-  chips.forEach(function (chip) {
-    chip.addEventListener("click", function () {
-      var f = chip.getAttribute("data-f");
-      chips.forEach(function (c) {
-        c.setAttribute("aria-pressed", String(c === chip));
-      });
-      cards.forEach(function (card) {
-        var cats = (card.getAttribute("data-c") || "").split(" ");
-        card.hidden = !(f === "todos" || cats.indexOf(f) !== -1);
-      });
-    });
-  });
-
-  /* ---------- Atividade pública do GitHub ---------- */
-  var painel = document.getElementById("activity");
-  var corpo = document.getElementById("activityBody");
-
-  function dataCurta(iso) {
-    var d = new Date(iso);
-    return d.toLocaleDateString("pt-BR");
-  }
-
-  if (painel && corpo) {
-    fetch("https://api.github.com/users/" + GITHUB_USER + "/repos?per_page=100&sort=pushed")
-      .then(function (r) {
-        if (!r.ok) throw new Error("GitHub " + r.status);
-        return r.json();
-      })
-      .then(function (repos) {
-        var publicos = repos.filter(function (r) {
-          return !r.fork;
-        });
-
-        publicos
-          .sort(function (a, b) {
-            return new Date(b.pushed_at) - new Date(a.pushed_at);
-          })
-          .slice(0, 6)
-          .forEach(function (r) {
-            var linha = document.createElement("div");
-            linha.className = "commit";
-
-            var d = document.createElement("span");
-            d.className = "d";
-            d.textContent = dataCurta(r.pushed_at);
-
-            var a = document.createElement("a");
-            a.href = r.html_url;
-            a.target = "_blank";
-            a.rel = "noopener";
-            a.textContent = r.name;
-
-            var l = document.createElement("span");
-            l.className = "l";
-            l.textContent = r.language || "";
-
-            linha.appendChild(d);
-            linha.appendChild(a);
-            linha.appendChild(l);
-            corpo.appendChild(linha);
-          });
-
-        painel.hidden = false;
-      })
-      .catch(function () {
-        /* sem rede ou limite da API: o painel simplesmente não aparece */
-      });
-  }
 })();
