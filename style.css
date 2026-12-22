@@ -932,6 +932,10 @@ svg {
   --c: #b18cff;
 }
 
+.t-sec {
+  --c: #ff7a8a;
+}
+
 .deep {
   position: sticky;
   top: 90px;
@@ -951,9 +955,9 @@ svg {
   gap: 0.3rem;
   padding: 0.3rem;
   border: 1px solid var(--line);
-  border-radius: 999px;
+  border-radius: 18px;
   background: rgba(13, 19, 29, 0.6);
-  overflow-x: auto;
+  flex-wrap: wrap;
   scrollbar-width: none;
 }
 
@@ -962,13 +966,13 @@ svg {
   flex: 1 0 auto;
   align-items: center;
   justify-content: center;
-  gap: 0.5rem;
-  padding: 0.5rem 0.9rem;
+  gap: 0.4rem;
+  padding: 0.5rem 0.6rem;
   border: 0;
   border-radius: 999px;
   background: transparent;
   font-family: var(--font-mono);
-  font-size: 0.8rem;
+  font-size: 0.76rem;
   color: var(--text-soft);
   cursor: pointer;
   transition:
@@ -1308,6 +1312,10 @@ svg {
   color: var(--text-soft);
 }
 
+.pcard.pfeature .tags {
+  margin-top: 0.2rem;
+}
+
 .pfeature-side {
   display: flex;
   flex-direction: column;
@@ -1321,6 +1329,21 @@ svg {
   font-family: var(--font-mono);
   font-size: 0.74rem;
   color: var(--cyan);
+}
+
+.pfeature-label.wip-label {
+  margin-top: 0.4rem;
+  color: var(--amber);
+}
+
+.checks.evolving li::before {
+  background: var(--amber);
+  box-shadow: 0 0 10px var(--amber);
+}
+
+.tool .state {
+  display: inline-flex;
+  font-size: inherit;
 }
 
 /* ---------- Contato ---------- */
@@ -1545,6 +1568,12 @@ svg {
   .principles li {
     grid-template-columns: 1fr;
     gap: 0;
+  }
+
+  .dtabs {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    border-radius: 999px;
   }
 
   .dtab {

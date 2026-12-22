@@ -26,7 +26,7 @@
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css?v=20261222j" />
+    <link rel="stylesheet" href="style.css?v=20261222k" />
     <script>
       document.documentElement.classList.add("js");
     </script>
@@ -230,6 +230,7 @@
                 <li><b>Antes de codar</b> entendo o processo, a regra e o dado</li>
                 <li><b>Ao desenhar</b> separo responsabilidades e defino contratos</li>
                 <li><b>Ao entregar</b> testo, versiono e documento o porquê</li>
+                <li><b>Sempre</b> trato segurança como requisito, não como ajuste final</li>
                 <li><b>Em produção</b> acompanho logs, falhas e resultado</li>
               </ul>
             </div>
@@ -240,6 +241,7 @@
                 <button class="dtab t-web" id="tab-d-django" role="tab" aria-controls="d-django" aria-selected="false" tabindex="-1"><i></i>Django</button>
                 <button class="dtab t-api" id="tab-d-fastapi" role="tab" aria-controls="d-fastapi" aria-selected="false" tabindex="-1"><i></i>FastAPI</button>
                 <button class="dtab t-ia" id="tab-d-ia" role="tab" aria-controls="d-ia" aria-selected="false" tabindex="-1"><i></i>IA</button>
+                <button class="dtab t-sec" id="tab-d-sec" role="tab" aria-controls="d-sec" aria-selected="false" tabindex="-1"><i></i>Segurança</button>
                 <button class="dtab t-lead" id="tab-d-lead" role="tab" aria-controls="d-lead" aria-selected="false" tabindex="-1"><i></i>Liderança</button>
               </div>
               <div class="dpanel t-rpa" id="d-rpa" role="tabpanel" aria-labelledby="tab-d-rpa" tabindex="0">
@@ -293,6 +295,19 @@
                   <li>Estudo de IA aplicada ao trabalho e à liderança</li>
                 </ul>
                 <div class="evidence"><span class="evidence-l">formação:</span><a href="https://cursos.alura.com.br/user/vitorzavanj" target="_blank" rel="noopener">IA no trabalho: assistentes e agentes</a><a href="https://cursos.alura.com.br/user/vitorzavanj" target="_blank" rel="noopener">Liderança na era da IA</a><a href="https://cursos.alura.com.br/user/vitorzavanj" target="_blank" rel="noopener">Claude Code</a></div>
+              </div>
+              <div class="dpanel t-sec" id="d-sec" role="tabpanel" aria-labelledby="tab-d-sec" tabindex="0">
+                <span class="dpanel-k">// segurança · prioridade contínua</span>
+                <h3>Segurança desde o desenho, não no fim</h3>
+                <p>Segurança é uma prioridade constante e um estudo que não para. Trato como requisito desde o início: o que cada parte pode acessar, quem pode fazer o quê e o que acontece quando algo falha. A cada coisa nova que aprendo, reviso o que já está no ar.</p>
+                <span class="dpanel-sub">// na prática</span>
+                <ul class="checks">
+                  <li>Menor privilégio: permissões por grupo e robôs sem acesso aos segredos da aplicação</li>
+                  <li>Login protegido contra força bruta (django-axes) e autenticação via OAuth 2.0</li>
+                  <li>Agente em Go restrito à pasta aprovada, bloqueando ../ e links simbólicos</li>
+                  <li>Entrada sanitizada, credenciais fora do código e HTTPS configurável</li>
+                </ul>
+                <div class="evidence"><span class="evidence-l">onde:</span><a href="https://github.com/Zavan7/maestro-zavan" target="_blank" rel="noopener">Maestro</a><a href="https://github.com/Zavan7/blog-zvlabs" target="_blank" rel="noopener">Blog ZV Labs</a><span>estudo contínuo: Linux e segurança de aplicações</span></div>
               </div>
               <div class="dpanel t-lead" id="d-lead" role="tabpanel" aria-labelledby="tab-d-lead" tabindex="0">
                 <span class="dpanel-k">// liderança técnica <span class="state wip">em desenvolvimento</span></span>
@@ -384,13 +399,15 @@
             <div class="pfeature-main">
               <div class="pmeta">
                 <span>maestro-zavan</span>
-                <span class="tool">projeto autoral · v1.1.0</span>
+                <span class="tool">projeto autoral · v1.1.0 · <span class="state wip">em evolução</span></span>
               </div>
               <h3>Maestro: orquestrador de automações RPA</h3>
               <p>
                 Plataforma que cadastra, executa, agenda e audita robôs. Desenhei
                 a arquitetura, implementei backend e agente e conduzo o projeto
-                como produto, com escopo por versão, changelog e testes.
+                como produto, com escopo por versão, changelog e testes. Hoje ele
+                está em evolução: refinando regras de negócio, proposta de valor
+                para o mercado e pontos técnicos a cada versão.
               </p>
               <span class="step-chips"><span class="chip-rpa">rpa</span><span class="chip-web">web</span><span class="chip-lead">liderança</span></span>
               <div class="tags"><span class="tag">Django</span><span class="tag">Celery + Redis</span><span class="tag">Channels</span><span class="tag">Go</span><span class="tag">Docker</span></div>
@@ -405,6 +422,12 @@
                 <li><b>Celery + Redis:</b> robô fora do ciclo HTTP, com timeout e retentativa</li>
                 <li><b>WebSocket:</b> log ao vivo, gravado também no banco a cada 0,5 s</li>
                 <li><b>Agente em Go:</b> binário único, conexão de saída e reenvio ao reconectar</li>
+              </ul>
+              <span class="pfeature-label wip-label">// em evolução</span>
+              <ul class="checks evolving">
+                <li><b>Regras de negócio:</b> revisão dos fluxos de execução, permissões e agendamento</li>
+                <li><b>Valor de mercado:</b> proposta de valor, público e posicionamento do produto</li>
+                <li><b>Técnico e segurança:</b> ajustes de arquitetura e proteção a cada versão</li>
               </ul>
             </div>
           </article>
@@ -503,6 +526,6 @@
       </div>
     </footer>
 
-    <script src="script.js?v=20261222j"></script>
+    <script src="script.js?v=20261222k"></script>
   </body>
 </html>
