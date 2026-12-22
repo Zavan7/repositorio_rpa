@@ -26,7 +26,7 @@
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css?v=20261222e" />
+    <link rel="stylesheet" href="style.css?v=20261222f" />
     <script>
       document.documentElement.classList.add("js");
     </script>
@@ -53,10 +53,10 @@
         </button>
 
         <div class="menu" id="menu">
+          <a href="#skills">Skills</a>
           <a href="#sobre">Sobre</a>
           <a href="#experiencia">Experiência</a>
           <a href="#projetos">Projetos</a>
-          <a href="#skills">Skills</a>
           <a class="btn btn-primary" href="#contato">Vamos conversar</a>
         </div>
       </nav>
@@ -99,7 +99,7 @@
           </div>
         </div>
 
-        <a class="scroll-hint" href="#sobre" aria-label="Rolar para Sobre">
+        <a class="scroll-hint" href="#skills" aria-label="Rolar para Skills">
           <span class="mouse"><i></i></span>
           <span>scroll</span>
         </a>
@@ -113,12 +113,12 @@
             <span>RPA em operação real (HCosta)</span>
           </div>
           <div class="kpi">
-            <b>Python · SQL</b>
-            <span>automação e dados</span>
+            <b>RPA · Dados</b>
+            <span>Python, Playwright, SQL</span>
           </div>
           <div class="kpi">
-            <b>Django · Go</b>
-            <span>backend e serviços</span>
+            <b>Web</b>
+            <span>Django, FastAPI, Go</span>
           </div>
           <div class="kpi">
             <b>Liderança</b>
@@ -127,12 +127,79 @@
         </div>
       </div>
 
+      <!-- ================= SKILLS: TRÊS FRENTES ================= -->
+      <section class="section" id="skills">
+        <div class="wrap">
+          <div class="shead reveal">
+            <span class="kicker"><b>01</b> // skills</span>
+            <h2>Três frentes, <em>um mesmo padrão.</em></h2>
+            <p>
+              Automação, web e liderança técnica se conectam no meu trabalho:
+              o robô precisa de um backend confiável, e os dois precisam de
+              decisões bem tomadas.
+            </p>
+          </div>
+
+          <div class="tracks">
+            <article class="track glass t-rpa reveal">
+              <div class="track-top">
+                <span class="track-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="10" y="16" width="28" height="22" rx="7"/><path d="M24 16v-6"/><circle cx="24" cy="8" r="2.5"/><circle cx="18.5" cy="27" r="2.6" class="fill"/><circle cx="29.5" cy="27" r="2.6" class="fill"/><path d="M6 24v6M42 24v6"/></svg></span>
+                <span class="track-n">frente 01</span>
+              </div>
+              <span class="track-label">// rpa e automação</span>
+              <h3>RPA e automação</h3>
+              <p>Robôs que acessam sistemas, tratam dados e entregam resultado em operação real.</p>
+              <ul class="checks">
+                <li>Playwright e Selenium com Page Object</li>
+                <li>pandas e SQL para tratar e consolidar dados</li>
+                <li>Timeout, retentativa e logs estruturados</li>
+              </ul>
+              <div class="tags"><span class="tag">Python</span><span class="tag">Playwright</span><span class="tag">Selenium</span><span class="tag">pandas</span><span class="tag">OpenPyXL</span><span class="tag">SQL</span></div>
+            </article>
+            <article class="track glass t-web reveal">
+              <div class="track-top">
+                <span class="track-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="6" y="9" width="36" height="30" rx="5"/><path d="M6 17h36"/><circle cx="11" cy="13" r="1.2" class="fill"/><circle cx="15" cy="13" r="1.2" class="fill"/><path d="M19 24l-5 4.5 5 4.5M29 24l5 4.5-5 4.5M26 22.5l-4 12"/></svg></span>
+                <span class="track-n">frente 02</span>
+              </div>
+              <span class="track-label">// web e backend</span>
+              <h3>Web e backend</h3>
+              <p>Sistemas e serviços que sustentam as automações e os produtos.</p>
+              <ul class="checks">
+                <li>Django com Celery, Redis e Channels</li>
+                <li>APIs e microsserviços em FastAPI</li>
+                <li>OAuth 2.0, permissões e Docker</li>
+              </ul>
+              <div class="tags"><span class="tag">Django</span><span class="tag">FastAPI</span><span class="tag">Celery</span><span class="tag">Redis</span><span class="tag">Go</span><span class="tag">Docker</span><span class="tag">JavaScript</span></div>
+            </article>
+            <article class="track glass t-lead reveal">
+              <div class="track-top">
+                <span class="track-icon"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="11" r="5"/><circle cx="11" cy="35" r="4"/><circle cx="24" cy="37" r="4"/><circle cx="37" cy="35" r="4"/><path d="M24 16v17M21 15l-8 16.5M27 15l8 16.5"/><path d="M24 3.5l1.4 2.4 2.6.5-1.9 1.8.4 2.6-2.5-1.2-2.5 1.2.4-2.6-1.9-1.8 2.6-.5z" class="fill"/></svg></span>
+                <span class="track-n">frente 03 <span class="state wip">em desenvolvimento</span></span>
+              </div>
+              <span class="track-label">// liderança técnica</span>
+              <h3>Liderança técnica</h3>
+              <p>Perfil que estou construindo com estudo estruturado e prática no dia a dia.</p>
+              <ul class="checks">
+                <li>Decisões técnicas registradas e explicadas</li>
+                <li>Escopo e prioridade por versão no Maestro</li>
+                <li>Ponte entre engenharia e negócio</li>
+              </ul>
+              <div class="tags"><span class="tag">Tech Lead</span><span class="tag">Perfis de Liderança</span><span class="tag">Liderança na era da IA</span><span class="tag">Autoliderança</span><span class="tag">Lean e RPA</span></div>
+            </article>
+          </div>
+          <p class="tracks-note reveal">
+            Formação em liderança pela Carreira Liderança da Alura, em andamento.
+            <a href="https://cursos.alura.com.br/user/vitorzavanj" target="_blank" rel="noopener">certificados ↗</a>
+          </p>
+        </div>
+      </section>
+
       <!-- ================= SOBRE ================= -->
       <section class="section" id="sobre">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <p class="eyebrow">sobre mim</p>
-            <h2>Mais do que código</h2>
+        <div class="wrap about">
+          <div class="shead reveal">
+            <span class="kicker"><b>02</b> // sobre</span>
+            <h2>Mais do que <em>código.</em></h2>
             <p>
               Sou desenvolvedor Python e trabalho com automação de processos
               críticos desde 2025. Começo pela regra de negócio e pelos dados,
@@ -142,55 +209,48 @@
           </div>
 
           <div class="pillars">
-            <article class="pillar reveal">
+            <article class="pillar glass reveal">
               <span class="pillar-n">01</span>
-              <h3>Perfil analítico</h3>
-              <p>SQL e dados para medir volume, gargalos e exceções antes de automatizar.</p>
+              <div>
+                <h3>Perfil analítico</h3>
+                <p>SQL e dados para medir volume, gargalos e exceções antes de automatizar.</p>
+              </div>
             </article>
-            <article class="pillar reveal">
+            <article class="pillar glass reveal">
               <span class="pillar-n">02</span>
-              <h3>Regras de negócio</h3>
-              <p>Levanto exceções e critérios com quem opera e transformo em fluxo e tratamento de erro.</p>
+              <div>
+                <h3>Regras de negócio</h3>
+                <p>Levanto exceções e critérios com quem opera e transformo em fluxo e tratamento de erro.</p>
+              </div>
             </article>
-            <article class="pillar reveal">
+            <article class="pillar glass reveal">
               <span class="pillar-n">03</span>
-              <h3>Visão de produto</h3>
-              <p>Escopo, prioridade e acompanhamento depois que o robô entra em produção.</p>
+              <div>
+                <h3>Visão de produto</h3>
+                <p>Escopo, prioridade e acompanhamento depois que a entrega vai para produção.</p>
+              </div>
             </article>
-            <article class="pillar dev reveal">
-              <span class="pillar-n">04 <span class="state wip">em desenvolvimento</span></span>
-              <h3>Liderança técnica</h3>
-              <p>Em estudo na Carreira Liderança da Alura e em prática no Maestro: decisões registradas e trade-offs explicados.</p>
-            </article>
-          </div>
-
-          <div class="study reveal">
-            <h3>Formação em liderança · Alura, em andamento</h3>
-            <div class="tags">
-              <span class="tag">Tech Lead</span>
-              <span class="tag">Perfis de Liderança</span>
-              <span class="tag">Liderança na era da IA</span>
-              <span class="tag">Autoliderança</span>
-              <span class="tag">Gestão de Processos: Lean e RPA</span>
-            </div>
           </div>
         </div>
       </section>
 
       <!-- ================= EXPERIÊNCIA ================= -->
-      <section class="section alt" id="experiencia">
+      <section class="section" id="experiencia">
         <div class="wrap">
-          <div class="section-head reveal">
-            <p class="eyebrow">git log --oneline</p>
-            <h2>Experiência</h2>
+          <div class="shead reveal">
+            <span class="kicker"><b>03</b> // experiência</span>
+            <h2>Onde isso <em>acontece.</em></h2>
           </div>
 
           <div class="timeline">
-            <div class="step now reveal">
-              <time>2025 → hoje</time>
+            <div class="step glass now reveal">
+              <div class="step-head">
+                <time>2025 → hoje</time>
+                <span class="step-chips"><span class="chip-rpa">rpa</span><span class="chip-dados">dados</span></span>
+              </div>
               <h3>Assistente de Control Desk · HCosta</h3>
               <p>Automações de processos críticos da operação, do desenvolvimento ao acompanhamento das execuções.</p>
-              <ul>
+              <ul class="checks two">
                 <li>Robôs Python em operação diária</li>
                 <li>SQL para extração e métricas</li>
                 <li>Relatórios que substituem trabalho manual</li>
@@ -198,20 +258,26 @@
               </ul>
             </div>
 
-            <div class="step reveal">
-              <time>2025 → hoje</time>
+            <div class="step glass reveal">
+              <div class="step-head">
+                <time>2025 → hoje</time>
+                <span class="step-chips"><span class="chip-rpa">rpa</span><span class="chip-web">web</span><span class="chip-lead">liderança</span></span>
+              </div>
               <h3>Maestro e ZV Labs · projetos autorais</h3>
               <p>Arquitetura e desenvolvimento do Maestro, do Blog ZV Labs e do microsserviço Eco, com escopo por versão, SemVer, changelog e testes.</p>
             </div>
 
-            <div class="step reveal">
-              <time>em andamento</time>
+            <div class="step glass reveal">
+              <div class="step-head">
+                <time>em andamento</time>
+                <span class="step-chips"><span class="chip-web">web</span><span class="chip-lead">liderança</span></span>
+              </div>
               <h3>Formação</h3>
               <p>
                 Análise e Desenvolvimento de Sistemas (ADS) e formação contínua
-                na Alura: 58 cursos, trilhas de Python com OO e SQL e
-                checkpoint back-end Python.
-                <a href="https://cursos.alura.com.br/user/vitorzavanj" target="_blank" rel="noopener">Certificados →</a>
+                na Alura: 58 cursos, trilhas de Python com OO e SQL, checkpoint
+                back-end Python e Carreira Liderança.
+                <a href="https://cursos.alura.com.br/user/vitorzavanj" target="_blank" rel="noopener">certificados ↗</a>
               </p>
             </div>
           </div>
@@ -221,16 +287,23 @@
       <!-- ================= PROJETOS ================= -->
       <section class="section" id="projetos">
         <div class="wrap">
-          <div class="section-head reveal">
-            <p class="eyebrow">ls projetos/</p>
-            <h2>Projetos</h2>
+          <div class="shead reveal">
+            <span class="kicker"><b>04</b> // projetos</span>
+            <h2>O que eu já <em>construí.</em></h2>
             <p>
               Automações e sistemas com o mesmo padrão: arquitetura clara,
               configuração por ambiente, logs estruturados e falha tratada.
             </p>
           </div>
 
-          <article class="pcard pfeature reveal">
+          <div class="filters reveal" role="group" aria-label="Filtrar projetos">
+            <button class="filter" data-f="todos" aria-pressed="true">todos</button>
+            <button class="filter" data-f="rpa" aria-pressed="false">rpa</button>
+            <button class="filter" data-f="web" aria-pressed="false">web</button>
+            <button class="filter" data-f="lead" aria-pressed="false">liderança</button>
+          </div>
+
+          <article class="pcard pfeature glass reveal" data-c="rpa web lead">
             <div class="pfeature-main">
               <div class="pmeta">
                 <span>maestro-zavan</span>
@@ -239,23 +312,18 @@
               <h3>Maestro: orquestrador de automações RPA</h3>
               <p>
                 Plataforma que cadastra, executa, agenda e audita robôs. Desenhei
-                a arquitetura e implementei backend e agente, com escopo por
-                versão, changelog e testes.
+                a arquitetura, implementei backend e agente e conduzo o projeto
+                como produto, com escopo por versão, changelog e testes.
               </p>
-              <div class="tags">
-                <span class="tag">Django</span>
-                <span class="tag">Celery + Redis</span>
-                <span class="tag">Channels</span>
-                <span class="tag">Go</span>
-                <span class="tag">Docker</span>
-              </div>
+              <span class="step-chips"><span class="chip-rpa">rpa</span><span class="chip-web">web</span><span class="chip-lead">liderança</span></span>
+              <div class="tags"><span class="tag">Django</span><span class="tag">Celery + Redis</span><span class="tag">Channels</span><span class="tag">Go</span><span class="tag">Docker</span></div>
               <div class="go-row">
                 <a href="https://github.com/Zavan7/maestro-zavan" target="_blank" rel="noopener">repositório →</a>
                 <a href="https://github.com/Zavan7/maestro-zavan/blob/main/CHANGELOG.md" target="_blank" rel="noopener">changelog →</a>
               </div>
             </div>
             <div class="pfeature-side">
-              <span class="pfeature-label">decisões técnicas</span>
+              <span class="pfeature-label">// decisões técnicas</span>
               <ul class="checks">
                 <li><b>Celery + Redis:</b> robô fora do ciclo HTTP, com timeout e retentativa</li>
                 <li><b>WebSocket:</b> log ao vivo, gravado também no banco a cada 0,5 s</li>
@@ -265,159 +333,86 @@
           </article>
 
           <div class="projects">
-            <article class="pcard reveal">
+            <article class="pcard glass reveal" data-c="rpa">
               <div class="pmeta">
                 <span>Diario-de-Bordo</span>
                 <span class="tool">Selenium + pandas</span>
               </div>
               <h3>Diário de Bordo: extração e consolidação</h3>
               <p>Extrai dados de campanhas, trata a base com pandas e entrega o relatório consolidado.</p>
-              <div class="tags">
-                <span class="tag">Selenium</span>
-                <span class="tag">pandas</span>
-                <span class="tag">Page Object</span>
-              </div>
+              <div class="tags"><span class="tag">Selenium</span><span class="tag">pandas</span><span class="tag">Page Object</span></div>
               <a class="go" href="https://github.com/Zavan7/Diario-de-Bordo" target="_blank" rel="noopener">repositório →</a>
             </article>
-            <article class="pcard reveal">
+            <article class="pcard glass reveal" data-c="rpa">
               <div class="pmeta">
                 <span>Automa-o-Download-via-CRM</span>
                 <span class="tool">Selenium</span>
               </div>
               <h3>Download de relatórios via CRM</h3>
               <p>Substitui um processo manual repetitivo, com credenciais fora do código e log por etapa.</p>
-              <div class="tags">
-                <span class="tag">Selenium</span>
-                <span class="tag">Page Object</span>
-                <span class="tag">.env</span>
-              </div>
+              <div class="tags"><span class="tag">Selenium</span><span class="tag">Page Object</span><span class="tag">.env</span></div>
               <a class="go" href="https://github.com/Zavan7/Automa-o-Download-via-CRM" target="_blank" rel="noopener">repositório →</a>
             </article>
-            <article class="pcard reveal">
+            <article class="pcard glass reveal" data-c="rpa">
               <div class="pmeta">
                 <span>desafio_rpa_seis</span>
                 <span class="tool">Playwright</span>
               </div>
               <h3>Contrato entre robô e orquestrador</h3>
               <p>Erros de domínio mapeados para códigos de saída: o orquestrador decide entre retentar, alertar ou encerrar.</p>
-              <div class="tags">
-                <span class="tag">Playwright</span>
-                <span class="tag">SOLID</span>
-                <span class="tag">logs JSON</span>
-              </div>
+              <div class="tags"><span class="tag">Playwright</span><span class="tag">SOLID</span><span class="tag">logs JSON</span></div>
               <a class="go" href="https://github.com/Zavan7/desafio_rpa_seis" target="_blank" rel="noopener">repositório →</a>
             </article>
-            <article class="pcard reveal">
+            <article class="pcard glass reveal" data-c="rpa">
               <div class="pmeta">
                 <span>desafio_rpa · 2 a 5</span>
                 <span class="tool">Playwright</span>
               </div>
               <h3>Resiliência em interfaces instáveis</h3>
               <p>Auto-waiting no lugar de sleep, elementos duplicados ou invisíveis e validação de erros de login.</p>
-              <div class="tags">
-                <span class="tag">Playwright</span>
-                <span class="tag">E2E</span>
-                <span class="tag">MongoDB</span>
-              </div>
-              <div class="go-row">
-                <a href="https://github.com/Zavan7/desafio_rpa_quatro" target="_blank" rel="noopener">sincronização →</a>
-                <a href="https://github.com/Zavan7/desafio_rpa_cinco" target="_blank" rel="noopener">interação →</a>
-              </div>
+              <div class="tags"><span class="tag">Playwright</span><span class="tag">E2E</span><span class="tag">MongoDB</span></div>
+              <div class="go-row"><a href="https://github.com/Zavan7/desafio_rpa_quatro" target="_blank" rel="noopener">sincronização →</a><a href="https://github.com/Zavan7/desafio_rpa_cinco" target="_blank" rel="noopener">interação →</a></div>
             </article>
-            <article class="pcard reveal">
+            <article class="pcard glass reveal" data-c="web">
               <div class="pmeta">
                 <span>blog-zvlabs</span>
                 <span class="state wip">em andamento</span>
               </div>
               <h3>Blog ZV Labs</h3>
               <p>Django com login só por OAuth 2.0, Markdown sanitizado e moderação de comentários.</p>
-              <div class="tags">
-                <span class="tag">Django</span>
-                <span class="tag">OAuth 2.0</span>
-                <span class="tag">nh3</span>
-              </div>
+              <div class="tags"><span class="tag">Django</span><span class="tag">OAuth 2.0</span><span class="tag">nh3</span></div>
               <a class="go" href="https://github.com/Zavan7/blog-zvlabs" target="_blank" rel="noopener">repositório →</a>
             </article>
-            <article class="pcard reveal">
+            <article class="pcard glass reveal" data-c="web">
               <div class="pmeta">
                 <span>Eco</span>
                 <span class="state wip">em andamento</span>
               </div>
               <h3>Eco: microsserviço de notificações</h3>
               <p>Notificações do Maestro extraídas para um serviço em FastAPI, desacoplado do orquestrador.</p>
-              <div class="tags">
-                <span class="tag">FastAPI</span>
-                <span class="tag">Microsserviço</span>
-              </div>
+              <div class="tags"><span class="tag">FastAPI</span><span class="tag">Microsserviço</span></div>
               <span class="go off">código ainda não público</span>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- ================= STACK ================= -->
-      <section class="section alt" id="skills">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <p class="eyebrow">cat skills.txt</p>
-            <h2>Skills</h2>
-          </div>
-
-          <div class="stack">
-            <div class="panel scard reveal">
-              <h3>Linguagens e dados</h3>
-              <div class="tags">
-                <span class="tag">Python</span>
-                <span class="tag">SQL</span>
-                <span class="tag">Go</span>
-                <span class="tag">JavaScript</span>
-                <span class="tag">MongoDB</span>
-                <span class="tag">SQLite</span>
-                <span class="tag">Redis</span>
-              </div>
-            </div>
-            <div class="panel scard reveal">
-              <h3>Automação e backend</h3>
-              <div class="tags">
-                <span class="tag">Playwright</span>
-                <span class="tag">Selenium</span>
-                <span class="tag">pandas</span>
-                <span class="tag">OpenPyXL</span>
-                <span class="tag">Django</span>
-                <span class="tag">FastAPI</span>
-                <span class="tag">Celery</span>
-                <span class="tag">Channels</span>
-              </div>
-            </div>
-            <div class="panel scard reveal">
-              <h3>Infra e práticas</h3>
-              <div class="tags">
-                <span class="tag">Docker / Compose</span>
-                <span class="tag">Linux</span>
-                <span class="tag">Git</span>
-                <span class="tag">uv</span>
-                <span class="tag">Testes</span>
-                <span class="tag">SOLID</span>
-                <span class="tag">SemVer</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       <!-- ================= CONTATO ================= -->
-      <section class="section contact" id="contato">
+      <section class="section" id="contato">
         <div class="wrap">
-          <p class="eyebrow reveal">contato</p>
-          <h2 class="reveal">Vamos <em>conversar?</em></h2>
-          <p class="reveal">
-            Aberto a oportunidades como desenvolvedor Python em RPA,
-            automação e backend.
-          </p>
-          <div class="cta reveal">
-            <a class="btn btn-primary" href="mailto:vitorzavanj@gmail.com">vitorzavanj@gmail.com</a>
-            <a class="btn" href="https://www.linkedin.com/in/vitor-zavan-831907297/" target="_blank" rel="noopener">LinkedIn</a>
-            <a class="btn" href="https://github.com/Zavan7" target="_blank" rel="noopener">GitHub</a>
+          <div class="contact glass reveal">
+            <span class="kicker"><b>05</b> // contato</span>
+            <h2>Vamos <em>conversar?</em></h2>
+            <p>
+              Aberto a oportunidades como desenvolvedor Python em RPA, web e
+              backend, com liderança técnica em desenvolvimento.
+            </p>
+            <div class="cta">
+              <a class="btn btn-primary" href="mailto:vitorzavanj@gmail.com">vitorzavanj@gmail.com</a>
+              <a class="btn" href="https://www.linkedin.com/in/vitor-zavan-831907297/" target="_blank" rel="noopener">LinkedIn</a>
+              <a class="btn" href="https://github.com/Zavan7" target="_blank" rel="noopener">GitHub</a>
+            </div>
+            <span class="contact-status"><i class="pulse"></i> respondo por e-mail e LinkedIn</span>
           </div>
         </div>
       </section>
@@ -431,6 +426,6 @@
       </div>
     </footer>
 
-    <script src="script.js?v=20261222e"></script>
+    <script src="script.js?v=20261222f"></script>
   </body>
 </html>
