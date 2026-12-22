@@ -1296,6 +1296,21 @@ svg {
   background: var(--grad);
 }
 
+.pcard.pfeature-eco {
+  border-style: dashed;
+  background:
+    radial-gradient(circle at 100% 0%, rgba(95, 211, 141, 0.12), transparent 55%),
+    linear-gradient(180deg, rgba(23, 32, 47, 0.7), rgba(16, 22, 31, 0.55));
+}
+
+.pcard.pfeature-eco::after {
+  background: linear-gradient(90deg, #5fd38d, var(--amber));
+}
+
+.pfeature-side .pfeature-label + .checks {
+  margin-bottom: 0.4rem;
+}
+
 .pfeature-main {
   display: flex;
   flex-direction: column;

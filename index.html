@@ -26,7 +26,7 @@
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="style.css?v=20261222k" />
+    <link rel="stylesheet" href="style.css?v=20261222l" />
     <script>
       document.documentElement.classList.add("js");
     </script>
@@ -218,8 +218,8 @@
                 </p>
                 <p>
                   Fora dela, criei o <strong>Maestro</strong>, orquestrador de
-                  robôs em Django com agente em Go, e o <strong>Eco</strong>,
-                  microsserviço de notificações em FastAPI. Uso
+                  robôs em Django com agente em Go, e estou desenhando o
+                  <strong>Eco</strong>, microsserviço de notificações em FastAPI. Uso
                   <strong>IA</strong> para acelerar a entrega, sem abrir mão de
                   revisão, e invisto na formação em
                   <strong>liderança técnica</strong>.
@@ -273,15 +273,15 @@
               <div class="dpanel t-api" id="d-fastapi" role="tabpanel" aria-labelledby="tab-d-fastapi" tabindex="0">
                 <span class="dpanel-k">// fastapi · serviços desacoplados</span>
                 <h3>Cada peça com uma responsabilidade</h3>
-                <p>Quando uma parte do sistema precisa evoluir sozinha, ela vira um serviço. O Eco nasceu assim: as notificações saem de dentro do Maestro e passam a ser um microsserviço em FastAPI, com contrato próprio, sem acoplar o orquestrador ao canal de envio.</p>
+                <p>Quando uma parte do sistema precisa evoluir sozinha, ela vira um serviço. O Eco está sendo desenhado assim: as notificações vão sair de dentro do Maestro e virar um microsserviço em FastAPI, com contrato próprio e versionado, sem acoplar o orquestrador ao canal de envio.</p>
                 <span class="dpanel-sub">// na prática</span>
                 <ul class="checks">
                   <li>APIs assíncronas com validação de entrada e saída via Pydantic</li>
                   <li>Contrato claro entre serviços: o Maestro publica o evento, o Eco decide como avisar</li>
-                  <li>Primeiro caso de uso: alerta de falha definitiva de um robô</li>
+                  <li>Primeiro caso de uso planejado: alerta de falha definitiva de um robô</li>
                   <li>Novos canais entram sem mexer no orquestrador</li>
                 </ul>
-                <div class="evidence"><span class="evidence-l">onde:</span><span>Eco · em andamento</span><a href="https://github.com/Zavan7/maestro-zavan" target="_blank" rel="noopener">Maestro</a></div>
+                <div class="evidence"><span class="evidence-l">onde:</span><span>Eco · em definição</span><a href="https://github.com/Zavan7/maestro-zavan" target="_blank" rel="noopener">Maestro</a></div>
               </div>
               <div class="dpanel t-ia" id="d-ia" role="tabpanel" aria-labelledby="tab-d-ia" tabindex="0">
                 <span class="dpanel-k">// ia · acelerador no desenvolvimento</span>
@@ -357,7 +357,7 @@
                 <span class="step-chips"><span class="chip-rpa">rpa</span><span class="chip-web">web</span><span class="chip-lead">liderança</span></span>
               </div>
               <h3>Maestro e ZV Labs · projetos autorais</h3>
-              <p>Arquitetura e desenvolvimento do Maestro, do Blog ZV Labs e do microsserviço Eco, com escopo por versão, SemVer, changelog e testes.</p>
+              <p>Arquitetura e desenvolvimento do Maestro e do Blog ZV Labs, e desenho do microsserviço Eco, com escopo por versão, SemVer, changelog e testes.</p>
             </div>
 
             <div class="step glass reveal">
@@ -432,6 +432,40 @@
             </div>
           </article>
 
+          <article class="pcard pfeature pfeature-eco glass reveal" data-c="web">
+            <div class="pfeature-main">
+              <div class="pmeta">
+                <span>eco</span>
+                <span class="tool">microsserviço · FastAPI · <span class="state wip">em definição</span></span>
+              </div>
+              <h3>Eco: microsserviço de notificações</h3>
+              <p>
+                Serviço que vai centralizar os avisos do Maestro, começando pelo
+                alerta de falha definitiva de um robô. O desenho está em
+                definição: a implementação aguarda uma versão mais robusta do
+                Maestro, para que as próximas atualizações dele não interfiram
+                no funcionamento do Eco.
+              </p>
+              <span class="step-chips"><span class="chip-web">web</span><span class="chip-lead">arquitetura</span></span>
+              <div class="tags"><span class="tag">FastAPI</span><span class="tag">Pydantic</span><span class="tag">Microsserviço</span><span class="tag">Eventos</span></div>
+              <div class="go-row"><span class="go off">código ainda não público</span></div>
+            </div>
+            <div class="pfeature-side">
+              <span class="pfeature-label wip-label">// decisões em aberto</span>
+              <ul class="checks evolving">
+                <li><b>Contrato de eventos:</b> quais dados o Maestro publica e em que formato</li>
+                <li><b>Integração:</b> chamada direta à API ou fila de mensagens</li>
+                <li><b>Canais:</b> e-mail primeiro e quais entram depois</li>
+              </ul>
+              <span class="pfeature-label">// por que esperar o Maestro</span>
+              <ul class="checks">
+                <li>Estabilizar a API e os eventos do Maestro antes de depender deles</li>
+                <li>Versionar o contrato para que mudanças no Maestro não quebrem o Eco</li>
+                <li>Evitar retrabalho no serviço a cada nova versão do orquestrador</li>
+              </ul>
+            </div>
+          </article>
+
           <div class="projects">
             <article class="pcard glass reveal" data-c="rpa">
               <div class="pmeta">
@@ -483,16 +517,6 @@
               <div class="tags"><span class="tag">Django</span><span class="tag">OAuth 2.0</span><span class="tag">nh3</span></div>
               <a class="go" href="https://github.com/Zavan7/blog-zvlabs" target="_blank" rel="noopener">repositório →</a>
             </article>
-            <article class="pcard glass reveal" data-c="web">
-              <div class="pmeta">
-                <span>Eco</span>
-                <span class="state wip">em andamento</span>
-              </div>
-              <h3>Eco: microsserviço de notificações</h3>
-              <p>Notificações do Maestro extraídas para um serviço em FastAPI, desacoplado do orquestrador.</p>
-              <div class="tags"><span class="tag">FastAPI</span><span class="tag">Microsserviço</span></div>
-              <span class="go off">código ainda não público</span>
-            </article>
           </div>
         </div>
       </section>
@@ -526,6 +550,6 @@
       </div>
     </footer>
 
-    <script src="script.js?v=20261222k"></script>
+    <script src="script.js?v=20261222l"></script>
   </body>
 </html>
