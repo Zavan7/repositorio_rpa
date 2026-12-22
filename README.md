@@ -6,9 +6,10 @@ Site estático (HTML, CSS e JavaScript puros) hospedado no GitHub Pages, com o m
 
 - **Hero** com o log simulado de uma execução do Maestro
 - **Maestro** em destaque: arquitetura (Django, Celery, Redis, Channels e agente em Go), recursos e decisões técnicas com trade-offs
-- **Automações** com filtro por ferramenta e tema, seção de **backend** (Blog, E-commerce, Eco) e atividade recente puxada ao vivo da API pública do GitHub
-- **Perfil além do código**: perfil analítico, regras de negócio, visão de produto e liderança técnica (em desenvolvimento), com a trilha de estudo
-- **Stack**, **experiência** e princípios de engenharia
+- **Perfil**: análise, regras de negócio, produto e liderança técnica (em desenvolvimento)
+- **Experiência** e formação
+- **Projetos**: automações e backend (Blog, Eco) em cards compactos
+- **Stack** em três grupos
 - Contato, responsivo, com suporte a `prefers-reduced-motion`
 
 ## Estrutura
@@ -16,7 +17,7 @@ Site estático (HTML, CSS e JavaScript puros) hospedado no GitHub Pages, com o m
 ```text
 index.html               página única
 style.css                tema (tokens iguais aos do Maestro)
-script.js                menu, animações, filtro e API do GitHub
+script.js                menu, animações e terminal do hero
 images/logo-mark.svg     logo do Maestro, usado também como favicon
 ```
 
