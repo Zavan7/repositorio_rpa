@@ -8,7 +8,7 @@ Visual futurista contínuo do início ao fim: fundo com grade e brilhos fixos, c
 
 - **Hero** pessoal com cargo rotativo e um fluxo de RPA animado em canvas: dados (CRM, Excel, SQL, Web) passam pelo robô e pelas regras de negócio e saem como relatório, banco ou alerta, com retentativa em laranja
 - **01 Skills**: três frentes, RPA e automação, web e backend e liderança técnica (em desenvolvimento)
-- **02 Sobre**: perfil analítico, regras de negócio e visão de produto
+- **02 Sobre**: bio objetiva, princípios de trabalho e painel com abas (RPA, Django, FastAPI, IA, Liderança) mostrando o que faço, como faço na prática e onde isso aparece
 - **03 Experiência**: linha do tempo com a frente de cada experiência
 - **04 Projetos**: Maestro em destaque e filtro por frente (rpa, web, liderança)
 - **05 Contato**, versão responsiva e suporte a `prefers-reduced-motion`
